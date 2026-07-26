@@ -5,11 +5,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001345",
-      "dk-q-001288",
-      "dk-q-000503"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -29,11 +25,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001615",
-      "dk-q-000437",
-      "dk-q-001666"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -53,11 +45,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001196",
-      "dk-q-002476",
-      "dk-q-000977"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -77,11 +65,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000137",
-      "dk-q-003082",
-      "dk-q-001621"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -101,11 +85,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000119",
-      "dk-q-002930",
-      "dk-q-000604"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -125,11 +105,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002112",
-      "dk-q-000712",
-      "dk-q-000445"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -149,11 +125,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001713",
-      "dk-q-001516",
-      "dk-q-002231"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -173,11 +145,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001694",
-      "dk-q-001925",
-      "dk-q-001642"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -197,11 +165,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001541",
-      "dk-q-000303",
-      "dk-q-003243"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -221,11 +185,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002679",
-      "dk-q-001408",
-      "dk-q-000543"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -245,11 +205,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003397",
-      "dk-q-000340",
-      "dk-q-000374"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -269,11 +225,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001140",
-      "dk-q-001487",
-      "dk-q-002539"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -293,11 +245,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002842",
-      "dk-q-001827",
-      "dk-q-001494"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -317,11 +265,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002507",
-      "dk-q-001313",
-      "dk-q-002977"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -341,11 +285,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003092",
-      "dk-q-002928",
-      "dk-q-003587"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -365,11 +305,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003436",
-      "dk-q-003138",
-      "dk-q-003625"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -389,11 +325,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002636",
-      "dk-q-000896",
-      "dk-q-002138"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -413,11 +345,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001294",
-      "dk-q-003482",
-      "dk-q-001854"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -437,11 +365,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001159",
-      "dk-q-000726",
-      "dk-q-001277"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -461,11 +385,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003539",
-      "dk-q-001761",
-      "dk-q-002027"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -485,11 +405,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002023",
-      "dk-q-002420",
-      "dk-q-003329"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -509,11 +425,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002066",
-      "dk-q-002790",
-      "dk-q-000118"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -533,11 +445,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002863",
-      "dk-q-002591",
-      "dk-q-003119"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -557,11 +465,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002403",
-      "dk-q-000015",
-      "dk-q-002302"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -581,11 +485,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000389",
-      "dk-q-000165",
-      "dk-q-002004"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -605,11 +505,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001170",
-      "dk-q-000572",
-      "dk-q-001284"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -629,11 +525,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002448",
-      "dk-q-001528",
-      "dk-q-000089"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -653,11 +545,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000426",
-      "dk-q-000977",
-      "dk-q-003672"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -677,11 +565,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002870",
-      "dk-q-003602",
-      "dk-q-000081"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -701,11 +585,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000236",
-      "dk-q-000943",
-      "dk-q-003636"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -725,11 +605,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003293",
-      "dk-q-002902",
-      "dk-q-000810"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -749,11 +625,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003188",
-      "dk-q-003576",
-      "dk-q-003515"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -773,11 +645,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001040",
-      "dk-q-000429",
-      "dk-q-001506"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -797,11 +665,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002253",
-      "dk-q-000531",
-      "dk-q-000769"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -821,11 +685,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000224",
-      "dk-q-001788",
-      "dk-q-001653"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -845,11 +705,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003427",
-      "dk-q-001127",
-      "dk-q-001914"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -869,11 +725,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002605",
-      "dk-q-001641",
-      "dk-q-002840"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -893,11 +745,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000698",
-      "dk-q-002788",
-      "dk-q-003571"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -917,11 +765,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000171",
-      "dk-q-001112",
-      "dk-q-001740"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -941,11 +785,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000088",
-      "dk-q-001440",
-      "dk-q-003447"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -965,11 +805,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003266",
-      "dk-q-003283",
-      "dk-q-003205"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -989,11 +825,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003083",
-      "dk-q-000054",
-      "dk-q-002870"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001154",
-      "dk-q-003151",
-      "dk-q-001621"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001745",
-      "dk-q-000520",
-      "dk-q-000487"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001663",
-      "dk-q-002879",
-      "dk-q-001337"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001831",
-      "dk-q-001286",
-      "dk-q-001321"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002932",
-      "dk-q-002053",
-      "dk-q-000594"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000141",
-      "dk-q-003332",
-      "dk-q-001152"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002022",
-      "dk-q-002481",
-      "dk-q-000161"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000693",
-      "dk-q-000216",
-      "dk-q-002198"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002983",
-      "dk-q-000674",
-      "dk-q-002822"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002517",
-      "dk-q-000741",
-      "dk-q-002815"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002457",
-      "dk-q-000780",
-      "dk-q-002901"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003539",
-      "dk-q-002064",
-      "dk-q-002041"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000558",
-      "dk-q-001933",
-      "dk-q-001434"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003571",
-      "dk-q-001003",
-      "dk-q-000198"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002433",
-      "dk-q-003519",
-      "dk-q-002031"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001571",
-      "dk-q-002885",
-      "dk-q-003691"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002326",
-      "dk-q-003441",
-      "dk-q-002096"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003566",
-      "dk-q-002935",
-      "dk-q-001322"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003173",
-      "dk-q-003329",
-      "dk-q-003101"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-001133",
-      "dk-q-002902",
-      "dk-q-001227"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003663",
-      "dk-q-000962",
-      "dk-q-000321"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002984",
-      "dk-q-000953",
-      "dk-q-003023"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002818",
-      "dk-q-003525",
-      "dk-q-002359"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003457",
-      "dk-q-001322",
-      "dk-q-000878"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003174",
-      "dk-q-001568",
-      "dk-q-001859"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000069",
-      "dk-q-001223",
-      "dk-q-002377"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002449",
-      "dk-q-003027",
-      "dk-q-001323"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000143",
-      "dk-q-002062",
-      "dk-q-001380"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000386",
-      "dk-q-001305",
-      "dk-q-001120"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000300",
-      "dk-q-000559",
-      "dk-q-001223"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002753",
-      "dk-q-001525",
-      "dk-q-000018"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002569",
-      "dk-q-002647",
-      "dk-q-003446"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002549",
-      "dk-q-003068",
-      "dk-q-000045"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000665",
-      "dk-q-003479",
-      "dk-q-002949"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-003619",
-      "dk-q-000731",
-      "dk-q-000995"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000332",
-      "dk-q-001019",
-      "dk-q-000105"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-002214",
-      "dk-q-002977",
-      "dk-q-001131"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "dk-q-000764",
-      "dk-q-003407",
-      "dk-q-001335"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000192",
-      "dk-q-003221",
-      "dk-q-000264"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002365",
-      "dk-q-002453",
-      "dk-q-002780"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000339",
-      "dk-q-002094",
-      "dk-q-003519"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000249",
-      "dk-q-000129",
-      "dk-q-002323"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001128",
-      "dk-q-001667",
-      "dk-q-002214"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001592",
-      "dk-q-003639",
-      "dk-q-001444"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002428",
-      "dk-q-001172",
-      "dk-q-001936"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002636",
-      "dk-q-002230",
-      "dk-q-001198"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002949",
-      "dk-q-001742",
-      "dk-q-001319"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003258",
-      "dk-q-001895",
-      "dk-q-000013"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003468",
-      "dk-q-003012",
-      "dk-q-003114"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000911",
-      "dk-q-001891",
-      "dk-q-000220"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002164",
-      "dk-q-000801",
-      "dk-q-002779"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002980",
-      "dk-q-003569",
-      "dk-q-001348"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001636",
-      "dk-q-002276",
-      "dk-q-000204"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003182",
-      "dk-q-001766",
-      "dk-q-000158"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001288",
-      "dk-q-002670",
-      "dk-q-003136"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001276",
-      "dk-q-000689",
-      "dk-q-003667"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001076",
-      "dk-q-002605",
-      "dk-q-001802"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003687",
-      "dk-q-001471",
-      "dk-q-002615"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001718",
-      "dk-q-003205",
-      "dk-q-000953"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001188",
-      "dk-q-001788",
-      "dk-q-003381"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001520",
-      "dk-q-002259",
-      "dk-q-000612"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003299",
-      "dk-q-000469",
-      "dk-q-001248"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002652",
-      "dk-q-000022",
-      "dk-q-000724"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001674",
-      "dk-q-002757",
-      "dk-q-001736"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001811",
-      "dk-q-000704",
-      "dk-q-001914"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000848",
-      "dk-q-000278",
-      "dk-q-000711"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002805",
-      "dk-q-001446",
-      "dk-q-002389"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001727",
-      "dk-q-001913",
-      "dk-q-001668"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003325",
-      "dk-q-002294",
-      "dk-q-003551"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000698",
-      "dk-q-001393",
-      "dk-q-000044"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003112",
-      "dk-q-002380",
-      "dk-q-003019"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002236",
-      "dk-q-001065",
-      "dk-q-003630"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002440",
-      "dk-q-003564",
-      "dk-q-001778"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001989",
-      "dk-q-001316",
-      "dk-q-000556"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002484",
-      "dk-q-003229",
-      "dk-q-001145"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000194",
-      "dk-q-002724",
-      "dk-q-003137"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001653",
-      "dk-q-002916",
-      "dk-q-000718"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001117",
-      "dk-q-002189",
-      "dk-q-001029"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003491",
-      "dk-q-000098",
-      "dk-q-002304"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000012",
-      "dk-q-000066",
-      "dk-q-003670"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002163",
-      "dk-q-003008",
-      "dk-q-000049"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000894",
-      "dk-q-002553",
-      "dk-q-000153"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000991",
-      "dk-q-002713",
-      "dk-q-001441"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000919",
-      "dk-q-002569",
-      "dk-q-000855"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002682",
-      "dk-q-000504",
-      "dk-q-001264"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000979",
-      "dk-q-003043",
-      "dk-q-002606"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001427",
-      "dk-q-001331",
-      "dk-q-001783"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002125",
-      "dk-q-001304",
-      "dk-q-002693"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000608",
-      "dk-q-001276",
-      "dk-q-003082"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000699",
-      "dk-q-001552",
-      "dk-q-002762"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002615",
-      "dk-q-000494",
-      "dk-q-001859"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003698",
-      "dk-q-002453",
-      "dk-q-001032"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000600",
-      "dk-q-000749",
-      "dk-q-000987"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002042",
-      "dk-q-003532",
-      "dk-q-003570"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000954",
-      "dk-q-003648",
-      "dk-q-000826"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001217",
-      "dk-q-000534",
-      "dk-q-000639"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002927",
-      "dk-q-001980",
-      "dk-q-002661"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003100",
-      "dk-q-000403",
-      "dk-q-001501"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000919",
-      "dk-q-003657",
-      "dk-q-000183"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003507",
-      "dk-q-001514",
-      "dk-q-000173"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001898",
-      "dk-q-000747",
-      "dk-q-002305"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002565",
-      "dk-q-003637",
-      "dk-q-001660"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000162",
-      "dk-q-000199",
-      "dk-q-000187"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000306",
-      "dk-q-003303",
-      "dk-q-003586"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000219",
-      "dk-q-001426",
-      "dk-q-001710"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001128",
-      "dk-q-001094",
-      "dk-q-002784"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002638",
-      "dk-q-003027",
-      "dk-q-003592"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002110",
-      "dk-q-000834",
-      "dk-q-002351"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000281",
-      "dk-q-001849",
-      "dk-q-001518"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-003139",
-      "dk-q-000701",
-      "dk-q-003052"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002068",
-      "dk-q-003007",
-      "dk-q-002234"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000548",
-      "dk-q-000132",
-      "dk-q-001590"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002350",
-      "dk-q-002324",
-      "dk-q-000903"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002359",
-      "dk-q-001552",
-      "dk-q-000567"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-002895",
-      "dk-q-001088",
-      "dk-q-003172"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-000463",
-      "dk-q-003398",
-      "dk-q-000256"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001240",
-      "dk-q-002147",
-      "dk-q-000031"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "dk-q-001826",
-      "dk-q-001678",
-      "dk-q-000120"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001579",
-      "dk-q-000388",
-      "dk-q-002787"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003657",
-      "dk-q-003020",
-      "dk-q-002525"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002769",
-      "dk-q-002632",
-      "dk-q-003489"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000877",
-      "dk-q-003650",
-      "dk-q-001542"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003528",
-      "dk-q-001500",
-      "dk-q-000501"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000982",
-      "dk-q-002885",
-      "dk-q-001414"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000487",
-      "dk-q-003434",
-      "dk-q-002006"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002978",
-      "dk-q-002468",
-      "dk-q-001393"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002027",
-      "dk-q-003362",
-      "dk-q-003414"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003565",
-      "dk-q-000727",
-      "dk-q-003235"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003252",
-      "dk-q-003028",
-      "dk-q-001389"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003697",
-      "dk-q-001255",
-      "dk-q-001291"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001834",
-      "dk-q-003450",
-      "dk-q-003624"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001745",
-      "dk-q-000814",
-      "dk-q-002917"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001034",
-      "dk-q-003367",
-      "dk-q-001017"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001894",
-      "dk-q-003204",
-      "dk-q-001566"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001163",
-      "dk-q-003325",
-      "dk-q-002428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003105",
-      "dk-q-002680",
-      "dk-q-003054"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000287",
-      "dk-q-002606",
-      "dk-q-003631"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002226",
-      "dk-q-001079",
-      "dk-q-003224"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001999",
-      "dk-q-003134",
-      "dk-q-003339"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003191",
-      "dk-q-002009",
-      "dk-q-002339"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002336",
-      "dk-q-001501",
-      "dk-q-000049"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001023",
-      "dk-q-001494",
-      "dk-q-000336"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000260",
-      "dk-q-002586",
-      "dk-q-000292"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000242",
-      "dk-q-003132",
-      "dk-q-002885"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001124",
-      "dk-q-000229",
-      "dk-q-002486"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000730",
-      "dk-q-003088",
-      "dk-q-003568"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001106",
-      "dk-q-003366",
-      "dk-q-003428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000118",
-      "dk-q-001004",
-      "dk-q-001133"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003120",
-      "dk-q-002882",
-      "dk-q-002143"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003290",
-      "dk-q-002868",
-      "dk-q-001345"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001726",
-      "dk-q-002751",
-      "dk-q-003432"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000288",
-      "dk-q-002535",
-      "dk-q-000227"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003056",
-      "dk-q-003481",
-      "dk-q-003012"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002123",
-      "dk-q-002336",
-      "dk-q-003157"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002463",
-      "dk-q-000527",
-      "dk-q-002917"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001193",
-      "dk-q-001337",
-      "dk-q-003657"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002729",
-      "dk-q-001320",
-      "dk-q-002835"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003144",
-      "dk-q-003394",
-      "dk-q-000228"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003667",
-      "dk-q-001633",
-      "dk-q-000515"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001411",
-      "dk-q-003344",
-      "dk-q-001353"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001908",
-      "dk-q-000562",
-      "dk-q-001839"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001841",
-      "dk-q-001518",
-      "dk-q-001156"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001046",
-      "dk-q-001938",
-      "dk-q-001598"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000851",
-      "dk-q-002167",
-      "dk-q-000061"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001086",
-      "dk-q-002780",
-      "dk-q-001780"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001394",
-      "dk-q-000367",
-      "dk-q-003458"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000132",
-      "dk-q-002871",
-      "dk-q-000455"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001037",
-      "dk-q-000760",
-      "dk-q-003174"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002057",
-      "dk-q-000232",
-      "dk-q-001641"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000908",
-      "dk-q-001773",
-      "dk-q-002615"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002378",
-      "dk-q-000304",
-      "dk-q-001593"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003048",
-      "dk-q-003247",
-      "dk-q-001737"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000243",
-      "dk-q-002301",
-      "dk-q-000928"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001298",
-      "dk-q-001543",
-      "dk-q-003432"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000387",
-      "dk-q-003315",
-      "dk-q-003292"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001793",
-      "dk-q-003191",
-      "dk-q-000773"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000444",
-      "dk-q-002764",
-      "dk-q-002404"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002984",
-      "dk-q-002694",
-      "dk-q-001463"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001628",
-      "dk-q-000237",
-      "dk-q-000041"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003667",
-      "dk-q-002749",
-      "dk-q-000050"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001661",
-      "dk-q-002603",
-      "dk-q-001401"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002162",
-      "dk-q-002829",
-      "dk-q-002459"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000506",
-      "dk-q-001359",
-      "dk-q-001783"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001943",
-      "dk-q-002570",
-      "dk-q-001068"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002179",
-      "dk-q-002220",
-      "dk-q-003557"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001835",
-      "dk-q-001640",
-      "dk-q-001917"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003130",
-      "dk-q-002147",
-      "dk-q-002081"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003616",
-      "dk-q-003168",
-      "dk-q-000766"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003245",
-      "dk-q-003075",
-      "dk-q-002385"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000595",
-      "dk-q-001788",
-      "dk-q-003680"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001812",
-      "dk-q-000877",
-      "dk-q-000448"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001151",
-      "dk-q-003115",
-      "dk-q-000822"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001706",
-      "dk-q-000968",
-      "dk-q-001647"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001345",
-      "dk-q-001603",
-      "dk-q-003298"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002920",
-      "dk-q-001547",
-      "dk-q-001187"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002008",
-      "dk-q-000504",
-      "dk-q-001599"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002493",
-      "dk-q-000510",
-      "dk-q-002327"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003160",
-      "dk-q-002754",
-      "dk-q-003385"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003596",
-      "dk-q-002094",
-      "dk-q-000564"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002918",
-      "dk-q-001530",
-      "dk-q-003299"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000541",
-      "dk-q-000538",
-      "dk-q-002150"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过前端静态站点掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002573",
-      "dk-q-002416",
-      "dk-q-003583"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "前端静态站点"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过Dockerfile优化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000703",
-      "dk-q-000945",
-      "dk-q-001789"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Dockerfile优化"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过多阶段构建掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003443",
-      "dk-q-001079",
-      "dk-q-003493"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "多阶段构建"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过volume持久化掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000402",
-      "dk-q-001257",
-      "dk-q-000641"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "volume持久化"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过网络连接掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002733",
-      "dk-q-003070",
-      "dk-q-003300"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "网络连接"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过Compose编排掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001191",
-      "dk-q-000950",
-      "dk-q-001233"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Compose编排"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过日志查看掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002010",
-      "dk-q-000320",
-      "dk-q-001309"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志查看"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过容器进入掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002358",
-      "dk-q-003234",
-      "dk-q-001860"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "容器进入"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过端口冲突掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003575",
-      "dk-q-002543",
-      "dk-q-002962"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "端口冲突"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过环境变量掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001857",
-      "dk-q-002159",
-      "dk-q-001708"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "环境变量"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过Actions构建镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-002413",
-      "dk-q-003269",
-      "dk-q-001424"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Actions构建镜像"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过部署排错掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001651",
-      "dk-q-003279",
-      "dk-q-002915"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署排错"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过Docker安装掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001773",
-      "dk-q-000990",
-      "dk-q-001779"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Docker安装"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过运行Nginx掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-000768",
-      "dk-q-003254",
-      "dk-q-002828"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行Nginx"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过运行MySQL掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-003142",
-      "dk-q-001160",
-      "dk-q-000637"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "运行MySQL"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过构建Node镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001484",
-      "dk-q-002542",
-      "dk-q-003144"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建Node镜像"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过构建SpringBoot镜像掌握Docker",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "dk-q-001762",
-      "dk-q-002343",
-      "dk-q-002439"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "构建SpringBoot镜像"
     ],

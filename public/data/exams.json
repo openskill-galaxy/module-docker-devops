@@ -1,28 +1,62 @@
 [
   {
     "id": "mod-docker-devops-exam-1",
-    "slug": "final-exam",
-    "title": "Docker 与 DevOps 工程实践 核心期末综合自测",
-    "summary": "全面检验您对 Docker 与 DevOps 工程实践 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "Docker 基础入门测评",
+    "summary": "覆盖容器与镜像概念、常用命令与端口映射等 Docker 入门必备考点。",
     "difficulty": "easy",
     "questionIds": [
       "mod-docker-devops-q-1",
-      "mod-docker-devops-q-2",
       "mod-docker-devops-q-3",
-      "mod-docker-devops-q-4"
+      "mod-docker-devops-q-5",
+      "mod-docker-devops-q-9",
+      "mod-docker-devops-q-11",
+      "mod-docker-devops-q-19",
+      "mod-docker-devops-q-20",
+      "mod-docker-devops-q-21",
+      "mod-docker-devops-q-24"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-docker-devops-exam-2",
-    "slug": "basic-exam",
-    "title": "Docker 与 DevOps 工程实践 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "Docker 与 DevOps 进阶强化测评",
+    "summary": "聚焦 Dockerfile 指令、多阶段构建、数据持久化与 CI/CD 流水线等进阶考点。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-docker-devops-q-1",
-      "mod-docker-devops-q-2"
+      "mod-docker-devops-q-2",
+      "mod-docker-devops-q-4",
+      "mod-docker-devops-q-6",
+      "mod-docker-devops-q-8",
+      "mod-docker-devops-q-10",
+      "mod-docker-devops-q-12",
+      "mod-docker-devops-q-13",
+      "mod-docker-devops-q-15",
+      "mod-docker-devops-q-22",
+      "mod-docker-devops-q-23"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-docker-devops-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "Docker 与 DevOps 综合模拟考试",
+    "summary": "综合镜像分层缓存、容器网络、故障排查与部署流水线设计等难点的全真模拟。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-docker-devops-q-4",
+      "mod-docker-devops-q-6",
+      "mod-docker-devops-q-7",
+      "mod-docker-devops-q-8",
+      "mod-docker-devops-q-14",
+      "mod-docker-devops-q-15",
+      "mod-docker-devops-q-16",
+      "mod-docker-devops-q-17",
+      "mod-docker-devops-q-18",
+      "mod-docker-devops-q-22"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60

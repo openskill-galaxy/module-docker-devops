@@ -1,146 +1,428 @@
 [
   {
     "id": "mod-docker-devops-q-1",
-    "slug": "question-course-1-2",
+    "slug": "question-1",
     "type": "single",
-    "stem": "在学习 [Docker 与 DevOps 工程实践] 的过程里，关于“容器的生命周期与运行控制”的核心考点，以下表述最为准确的是？",
+    "stem": "Docker 容器与传统虚拟机（VM）最本质的区别是？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "容器共享宿主机内核，通过 Namespace/Cgroups 实现隔离；VM 通过 Hypervisor 虚拟出完整硬件并运行独立内核"},
+      {"key": "B", "text": "容器必须比虚拟机占用更多内存"},
+      {"key": "C", "text": "虚拟机启动速度通常比容器快"},
+      {"key": "D", "text": "容器内运行的是完整的操作系统内核"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“容器的生命周期与运行控制”的正确答案为 A。解析：在 Docker 与 DevOps 工程实践 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "Docker 与 DevOps 工程实践",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "answer": ["A"],
+    "explanation": "容器是宿主机上被隔离的进程组：Namespace 隔离视图（PID、网络、挂载点等），Cgroups 限制资源，不需要启动独立内核，因此秒级启动、开销小。VM 则由 Hypervisor 模拟硬件、运行完整客户机操作系统。B、C 都说反了；容器镜像只包含用户态文件系统，不含内核（D 错）。",
+    "tags": ["容器原理"],
+    "difficulty": "easy",
+    "chapter": "mod-docker-devops-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-docker-devops-q-2",
-    "slug": "question-course-1-3",
+    "slug": "question-2",
     "type": "single",
-    "stem": "在学习 [Docker 与 DevOps 工程实践] 的过程里，关于“日志查看与交互式终端执行”的核心考点，以下表述最为准确的是？",
+    "stem": "docker stop 与 docker kill 的区别是？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "stop 先发 SIGTERM 给容器主进程留出优雅退出时间，超时后再发 SIGKILL；kill 默认直接发 SIGKILL"},
+      {"key": "B", "text": "stop 会删除容器，kill 只是暂停容器"},
+      {"key": "C", "text": "两者完全等价，只是命令别名不同"},
+      {"key": "D", "text": "kill 只能作用于已暂停的容器"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“日志查看与交互式终端执行”的正确答案为 A。解析：在 Docker 与 DevOps 工程实践 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "Docker 与 DevOps 工程实践",
-      "基础考点"
-    ],
+    "answer": ["A"],
+    "explanation": "docker stop 发送 SIGTERM，默认等待 10 秒（可用 -t 调整）让应用做清理（关连接、刷缓冲），超时未退出才补发 SIGKILL 强杀；docker kill 默认直接 SIGKILL（可用 --signal 指定其它信号）。两者都不会删除容器（删除是 docker rm），暂停是 docker pause（B、C、D 均错）。",
+    "tags": ["容器生命周期", "Docker命令"],
     "difficulty": "medium",
-    "chapter": "course-1",
+    "chapter": "mod-docker-devops-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-docker-devops-q-3",
-    "slug": "question-course-2-4",
+    "slug": "question-3",
     "type": "single",
-    "stem": "在学习 [Docker 与 DevOps 工程实践] 的过程里，关于“Dockerfile 指令深入解析”的核心考点，以下表述最为准确的是？",
+    "stem": "要进入正在运行的容器 web01 内部执行交互式 bash，正确的命令是？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "docker exec -it web01 bash"},
+      {"key": "B", "text": "docker run -it web01 bash"},
+      {"key": "C", "text": "docker attach --new web01"},
+      {"key": "D", "text": "docker logs -f web01"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“Dockerfile 指令深入解析”的正确答案为 A。解析：在 Docker 与 DevOps 工程实践 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "Docker 与 DevOps 工程实践",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "answer": ["A"],
+    "explanation": "docker exec 在已运行的容器内启动新进程，-i 保持标准输入、-t 分配伪终端，是排查容器内部状态的标准方式。docker run 会用镜像新建另一个容器而不是进入现有容器（B 错）；attach 是接到主进程的标准输入输出上，没有 --new 选项，且退出时容易带停容器（C 错）；logs 只能查看日志输出（D 错）。",
+    "tags": ["Docker命令", "排查"],
+    "difficulty": "easy",
+    "chapter": "mod-docker-devops-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-docker-devops-q-4",
-    "slug": "question-course-2-5",
+    "slug": "question-4",
     "type": "single",
-    "stem": "在学习 [Docker 与 DevOps 工程实践] 的过程里，关于“多阶段构建 (Multi-stage) 最佳实践”的核心考点，以下表述最为准确的是？",
+    "stem": "Dockerfile 中 CMD 与 ENTRYPOINT 的关系，正确的说法是？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "两者同时存在时，CMD 的内容作为默认参数附加给 ENTRYPOINT；docker run 后的命令行参数会覆盖 CMD"},
+      {"key": "B", "text": "CMD 优先级更高，会覆盖 ENTRYPOINT 指定的程序"},
+      {"key": "C", "text": "一个 Dockerfile 里必须同时写 CMD 和 ENTRYPOINT 才能构建成功"},
+      {"key": "D", "text": "ENTRYPOINT 只能用 shell 格式书写"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“多阶段构建 (Multi-stage) 最佳实践”的正确答案为 A。解析：在 Docker 与 DevOps 工程实践 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "Docker 与 DevOps 工程实践",
-      "基础考点"
-    ],
+    "answer": ["A"],
+    "explanation": "exec 格式下 ENTRYPOINT 定义固定的可执行程序，CMD 提供默认参数：最终命令 = ENTRYPOINT + CMD。docker run image 新参数 只替换 CMD 部分，--entrypoint 才能替换 ENTRYPOINT（B 错）。两者都可省略（基础镜像可能已提供，C 错）；ENTRYPOINT 推荐 exec（JSON 数组）格式，shell 格式反而会让信号无法传递给应用进程（D 错）。",
+    "tags": ["Dockerfile"],
     "difficulty": "medium",
-    "chapter": "course-2",
+    "chapter": "mod-docker-devops-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-docker-devops-q-5",
+    "slug": "question-5",
+    "type": "single",
+    "stem": "Dockerfile 中 COPY 与 ADD 的区别及使用建议是？",
+    "options": [
+      {"key": "A", "text": "ADD 额外支持自动解压本地 tar 包和 URL 下载；一般场景推荐使用语义更明确的 COPY"},
+      {"key": "B", "text": "COPY 功能是 ADD 的超集，ADD 已被废弃无法使用"},
+      {"key": "C", "text": "COPY 可以从任意 http 地址拉取文件，ADD 不行"},
+      {"key": "D", "text": "两者唯一区别是 ADD 速度更快"}
+    ],
+    "answer": ["A"],
+    "explanation": "ADD 在 COPY 基础上增加了两个隐式行为：本地 tar 归档自动解压到目标目录、支持 URL 拉取远程文件。这些隐式行为容易带来意外，官方最佳实践建议：普通复制用 COPY，确需自动解压才用 ADD，远程下载用 RUN curl/wget 以便控制校验与清理。B 关系说反且 ADD 未废弃；C 恰好说反；D 无速度差异之说。",
+    "tags": ["Dockerfile"],
+    "difficulty": "easy",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-docker-devops-q-6",
+    "slug": "question-6",
+    "type": "single",
+    "stem": "多阶段构建（Multi-stage build）能大幅缩小最终镜像体积的原因是？",
+    "options": [
+      {"key": "A", "text": "最终镜像只从构建阶段 COPY --from 出编译产物，编译器、依赖包等构建工具链全部留在中间阶段被丢弃"},
+      {"key": "B", "text": "它会自动把镜像用 gzip 压缩成一个文件"},
+      {"key": "C", "text": "它把所有层合并后上传到远端服务器代管"},
+      {"key": "D", "text": "它通过降低镜像的图像分辨率来减小体积"}
+    ],
+    "answer": ["A"],
+    "explanation": "多阶段构建允许一个 Dockerfile 里有多个 FROM：前面的阶段装编译器、拉依赖、执行构建；最终阶段基于精简基础镜像（如 alpine、distroless），仅 COPY --from=builder 编译产物。Go 应用镜像可从 1GB 级降到 10MB 级。B、C、D 均不是 Docker 的机制。",
+    "tags": ["Dockerfile", "多阶段构建"],
+    "difficulty": "medium",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-docker-devops-q-7",
+    "slug": "question-7",
+    "type": "single",
+    "stem": "关于 Docker 镜像分层与构建缓存，说法正确的是？",
+    "options": [
+      {"key": "A", "text": "镜像由只读层叠加而成，某条指令的缓存失效后，其后所有指令都要重新执行，因此应把变化频繁的 COPY 放在 Dockerfile 靠后位置"},
+      {"key": "B", "text": "每次构建都会完整重新执行所有指令，缓存只对 FROM 有效"},
+      {"key": "C", "text": "把 COPY . . 放在第一行能最大化利用缓存"},
+      {"key": "D", "text": "RUN 指令不会产生镜像层"}
+    ],
+    "answer": ["A"],
+    "explanation": "镜像是分层只读文件系统，构建时逐条指令比对缓存；一旦某层失效（如 COPY 的文件内容变了），后续层全部重建。所以最佳实践是先 COPY 依赖清单（package.json、go.mod）并安装依赖，再 COPY 源码——源码天天改，但依赖层可长期命中缓存。C 正相反，会导致任何文件改动都击穿全部缓存；RUN 会产生新层（D 错）。",
+    "tags": ["镜像分层", "构建缓存"],
+    "difficulty": "hard",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-docker-devops-q-8",
+    "slug": "question-8",
+    "type": "single",
+    "stem": "容器一启动就立即退出（Exited (0)），最常见的原因是？",
+    "options": [
+      {"key": "A", "text": "容器主进程（PID 1）执行完就结束了，比如 CMD 是一条瞬时命令或服务以 daemon 后台模式运行"},
+      {"key": "B", "text": "宿主机内存不足触发 OOM"},
+      {"key": "C", "text": "镜像文件损坏"},
+      {"key": "D", "text": "没有给容器配置固定 IP"}
+    ],
+    "answer": ["A"],
+    "explanation": "容器的生命周期等于主进程的生命周期：退出码 0 表示主进程正常结束——典型如 CMD 执行了一次性命令，或 nginx/mysqld 以后台守护模式启动导致前台 PID 1 立即返回。解决办法是让服务前台运行（如 nginx -g \"daemon off;\"）。OOM 通常是 137 退出码（B 错）；镜像损坏是拉取/启动报错（C 错）；容器不需要固定 IP 才能存活（D 错）。",
+    "tags": ["容器生命周期", "排查"],
+    "difficulty": "medium",
+    "chapter": "mod-docker-devops-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-docker-devops-q-9",
+    "slug": "question-9",
+    "type": "single",
+    "stem": "命令 docker run -d -p 8080:80 nginx 中 -p 8080:80 的含义是？",
+    "options": [
+      {"key": "A", "text": "把宿主机的 8080 端口映射到容器内的 80 端口，访问宿主机 8080 即访问容器内服务"},
+      {"key": "B", "text": "把容器的 8080 端口映射到宿主机 80 端口"},
+      {"key": "C", "text": "限制容器最多使用 8080KB 内存和 80% CPU"},
+      {"key": "D", "text": "同时开放容器的 8080 和 80 两个端口到公网"}
+    ],
+    "answer": ["A"],
+    "explanation": "-p 的格式是 宿主机端口:容器端口，8080:80 表示宿主机 8080 转发到容器 80。方向容易记反：冒号左边永远是宿主机侧（B 错）。资源限制用 --memory/--cpus（C 错）；-p 一次只声明一条映射规则（D 错）。-d 表示后台运行容器。",
+    "tags": ["Docker命令", "端口映射"],
+    "difficulty": "easy",
+    "chapter": "mod-docker-devops-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-docker-devops-q-10",
+    "slug": "question-10",
+    "type": "single",
+    "stem": "容器被删除后数据也随之丢失。要让 MySQL 容器的数据持久化，正确的做法是？",
+    "options": [
+      {"key": "A", "text": "使用数据卷或绑定挂载，把 /var/lib/mysql 挂载到容器外持久化存储"},
+      {"key": "B", "text": "定期 docker commit 把容器提交成新镜像来保存数据"},
+      {"key": "C", "text": "把数据写进镜像的只读层"},
+      {"key": "D", "text": "给容器设置 --restart=always 就不会丢数据"}
+    ],
+    "answer": ["A"],
+    "explanation": "持久化数据必须放在容器可写层之外：docker volume（由 Docker 管理，推荐）或 bind mount（挂载宿主机目录），例如 -v mysql_data:/var/lib/mysql。docker commit 把可写层固化进镜像，既臃肿又不适合频繁变化的数据（B 错）；镜像层只读不可写（C 错）；restart 策略只管重启，容器删除时可写层照样消失（D 错）。",
+    "tags": ["数据卷", "持久化"],
+    "difficulty": "medium",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-docker-devops-q-11",
+    "slug": "question-11",
+    "type": "single",
+    "stem": "Docker Compose 的主要用途是？",
+    "options": [
+      {"key": "A", "text": "用一个 YAML 文件声明式定义多容器应用（服务、网络、卷），一条命令统一启停"},
+      {"key": "B", "text": "跨多台物理机调度成千上万容器并自动故障迁移"},
+      {"key": "C", "text": "构建镜像时替代 Dockerfile"},
+      {"key": "D", "text": "扫描镜像中的安全漏洞"}
+    ],
+    "answer": ["A"],
+    "explanation": "Compose 面向单机多容器编排：compose.yaml 中定义 web、db、cache 等服务及其依赖、网络、卷，docker compose up -d 一键拉起，服务间通过服务名互相访问。跨主机集群调度是 Kubernetes/Swarm 的领域（B 错）；Compose 的 build 配置仍然引用 Dockerfile（C 错）；漏洞扫描是 trivy、docker scout 等工具的职责（D 错）。",
+    "tags": ["Docker Compose"],
+    "difficulty": "easy",
+    "chapter": "mod-docker-devops-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-docker-devops-q-12",
+    "slug": "question-12",
+    "type": "single",
+    "stem": "关于 CI/CD 的概念，下列说法最准确的是？",
+    "options": [
+      {"key": "A", "text": "持续集成指频繁合并代码并自动构建测试；持续部署指通过流水线把通过验证的版本自动发布到生产环境"},
+      {"key": "B", "text": "CI/CD 就是每月手动打包一次并由运维凌晨上传服务器"},
+      {"key": "C", "text": "持续集成的核心是尽量推迟代码合并，减少冲突次数"},
+      {"key": "D", "text": "只要用了 Git 就等于实现了 CI/CD"}
+    ],
+    "answer": ["A"],
+    "explanation": "CI（持续集成）强调小步频繁合并主干，每次提交自动触发构建、单测、静态检查，尽早暴露问题；CD 有两层：持续交付（随时可发布，发布需人工批准）和持续部署（全自动发布到生产）。手动打包上传正是 CI/CD 要消灭的模式（B 错）；推迟合并会积累巨大冲突，与 CI 理念相反（C 错）；Git 只是版本控制基础，不等于自动化流水线（D 错）。",
+    "tags": ["CI/CD", "DevOps"],
+    "difficulty": "medium",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-docker-devops-q-13",
+    "slug": "question-13",
+    "type": "single",
+    "stem": "在 GitHub Actions 工作流文件中，\"on: push: branches: [main]\" 这段配置的含义是？",
+    "options": [
+      {"key": "A", "text": "当 main 分支收到 push 时触发该工作流"},
+      {"key": "B", "text": "工作流会每天定时向 main 分支推送一次代码"},
+      {"key": "C", "text": "禁止任何人向 main 分支推送代码"},
+      {"key": "D", "text": "只有仓库管理员 push 才会触发工作流"}
+    ],
+    "answer": ["A"],
+    "explanation": "on 定义工作流的触发事件，push + branches 过滤器表示仅当推送目标是 main 分支时才运行。定时执行用 schedule + cron 表达式（B 错）；分支保护规则在仓库设置里配置，不是 workflow 的 on 字段（C 错）；触发与提交者角色无关（D 错）。常见触发器还有 pull_request、workflow_dispatch（手动）、tag push 等。",
+    "tags": ["GitHub Actions", "CI/CD"],
+    "difficulty": "medium",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-docker-devops-q-14",
+    "slug": "question-14",
+    "type": "single",
+    "stem": "为查明容器 app01 十分钟前崩溃重启的原因，下列哪组命令组合最有效？",
+    "options": [
+      {"key": "A", "text": "docker logs --since 15m app01 查看崩溃前日志 + docker inspect app01 查看退出码/OOMKilled 状态"},
+      {"key": "B", "text": "docker rmi app01 删除镜像后重新拉取"},
+      {"key": "C", "text": "docker pause app01 暂停容器观察"},
+      {"key": "D", "text": "docker system prune -a 清理系统后重启 Docker"}
+    ],
+    "answer": ["A"],
+    "explanation": "docker logs 保留着容器主进程的历史标准输出，--since 可限定时间窗口；docker inspect 的 State 字段给出 ExitCode、OOMKilled、StartedAt/FinishedAt 等关键线索（137 常意味着 OOM 或被 SIGKILL）。删镜像、清理系统都会破坏现场且不解释原因（B、D 错）；pause 只是冻结进程与定位历史崩溃无关（C 错）。",
+    "tags": ["排查", "日志"],
+    "difficulty": "hard",
+    "chapter": "mod-docker-devops-c-1",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-docker-devops-q-15",
+    "slug": "question-15",
+    "type": "multiple",
+    "stem": "以下哪些属于缩小 Docker 镜像体积的有效手段？",
+    "options": [
+      {"key": "A", "text": "使用多阶段构建，最终镜像只保留运行时产物"},
+      {"key": "B", "text": "选择 alpine、slim 或 distroless 等精简基础镜像"},
+      {"key": "C", "text": "将安装、清理合并到同一条 RUN 指令，并使用 .dockerignore 排除无关文件"},
+      {"key": "D", "text": "把编译器、调试工具都装进生产镜像以便随时排查问题"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "多阶段构建丢弃构建工具链（A 对）；精简基础镜像从源头减小底座体积（B 对）；由于每条 RUN 生成一层，apt-get install 与 rm -rf /var/lib/apt/lists/* 必须写在同一条 RUN 才能真正减小该层，.dockerignore 避免把 .git、node_modules 等送入构建上下文（C 对）。生产镜像塞进编译器和调试工具既增大体积又扩大攻击面，排查可用临时 debug 容器/ephemeral container 方案（D 错）。",
+    "tags": ["镜像优化"],
+    "difficulty": "medium",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-docker-devops-q-16",
+    "slug": "question-16",
+    "type": "multiple",
+    "stem": "关于容器网络与互联，下列说法正确的有哪些？",
+    "options": [
+      {"key": "A", "text": "同一自定义 bridge 网络中的容器可以通过容器名/服务名互相解析访问"},
+      {"key": "B", "text": "默认 bridge 网络下容器访问外网通过 NAT 转换实现"},
+      {"key": "C", "text": "host 网络模式下容器直接使用宿主机网络栈，不需要端口映射"},
+      {"key": "D", "text": "两个容器只要在同一台宿主机上，无论什么网络都能用容器名互相访问"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "自定义 bridge 网络内置 DNS，支持按容器名互访，这是 Compose 服务发现的基础（A 对）；容器出方向流量经宿主机做 SNAT/MASQUERADE（B 对）；host 模式共享宿主机网络命名空间，端口直接占用宿主机端口（C 对）。默认 bridge 网络不提供名称解析（只能用 IP 或已废弃的 --link），不同网络的容器彼此隔离，D 错。",
+    "tags": ["容器网络"],
+    "difficulty": "hard",
+    "chapter": "mod-docker-devops-c-1",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-docker-devops-q-17",
+    "slug": "question-17",
+    "type": "multiple",
+    "stem": "关于一条典型的“提交代码到自动部署”CI/CD 流水线，下列环节设计合理的有哪些？",
+    "options": [
+      {"key": "A", "text": "push 触发流水线：跑单元测试和代码检查，失败则终止并通知"},
+      {"key": "B", "text": "测试通过后构建 Docker 镜像，以 commit SHA 或版本号打 tag 推送到镜像仓库"},
+      {"key": "C", "text": "部署阶段拉取指定 tag 镜像滚动更新，保留快速回滚到上一版本的能力"},
+      {"key": "D", "text": "为了加快发布，生产环境统一使用 latest 标签并跳过测试环节"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "测试前置、快速失败是 CI 的基本原则（A 对）；镜像用不可变的 SHA/语义化版本 tag，保证可追溯、可复现（B 对）；滚动更新 + 保留旧版本镜像实现分钟级回滚（C 对）。latest 标签内容漂移、无法回滚定位，跳过测试更是把风险直接推向生产（D 错）。",
+    "tags": ["CI/CD", "部署"],
+    "difficulty": "medium",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-docker-devops-q-18",
+    "slug": "question-18",
+    "type": "multiple",
+    "stem": "关于 docker logs 与容器日志管理，下列说法正确的有哪些？",
+    "options": [
+      {"key": "A", "text": "docker logs 读取的是容器主进程的标准输出和标准错误"},
+      {"key": "B", "text": "docker logs -f 可以像 tail -f 一样持续跟踪新日志"},
+      {"key": "C", "text": "应用把日志只写到容器内文件而不输出到 stdout 时，docker logs 看不到这些日志"},
+      {"key": "D", "text": "json-file 日志驱动不配置轮转策略也永远不会占满磁盘"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "Docker 日志机制捕获的是 PID 1 的 stdout/stderr（A 对），-f 持续跟踪、--tail/--since 过滤（B 对）；容器化应用的最佳实践因此是把日志打到标准输出而非文件，否则 docker logs 无能为力（C 对）。json-file 驱动默认不轮转，长期运行会写满磁盘，必须配置 max-size/max-file（D 错）。",
+    "tags": ["日志", "运维"],
+    "difficulty": "medium",
+    "chapter": "mod-docker-devops-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-docker-devops-q-19",
+    "slug": "question-19",
+    "type": "judge",
+    "stem": "Docker 镜像是只读模板，容器是镜像的一个运行实例；同一个镜像可以同时启动多个互相隔离的容器。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。镜像与容器的关系类似程序与进程：镜像由只读层组成，启动容器时在其上叠加一个独立的可写层，因此一个镜像可派生任意多个容器，各容器的文件修改互不影响。这也是容器交付“一次构建、到处运行”的基础。",
+    "tags": ["容器原理"],
+    "difficulty": "easy",
+    "chapter": "mod-docker-devops-c-1",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-docker-devops-q-20",
+    "slug": "question-20",
+    "type": "judge",
+    "stem": "Dockerfile 中写多条 CMD 指令时，所有 CMD 会按顺序依次执行。",
+    "options": [],
+    "answer": ["F"],
+    "explanation": "错误。一个镜像最终只有一条 CMD 生效——Dockerfile 中写了多条时，只有最后一条被保留，前面的全部被忽略。需要顺序执行多个命令时，应写成一条（如用 && 连接、调用脚本，或 CMD [\"sh\",\"-c\",\"cmd1 && cmd2\"]）。ENTRYPOINT 同理也只有最后一条生效。",
+    "tags": ["Dockerfile"],
+    "difficulty": "easy",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-docker-devops-q-21",
+    "slug": "question-21",
+    "type": "judge",
+    "stem": "docker rm 只能删除已停止的容器；要强制删除正在运行的容器需要加 -f 参数。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。docker rm 默认拒绝删除运行中的容器并报错；docker rm -f 会先向容器发 SIGKILL 再删除，等价于 kill + rm。生产环境建议先 docker stop 优雅停止再 rm，避免应用来不及做清理导致数据不一致。",
+    "tags": ["Docker命令", "容器生命周期"],
+    "difficulty": "easy",
+    "chapter": "mod-docker-devops-c-1",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-docker-devops-q-22",
+    "slug": "question-22",
+    "type": "judge",
+    "stem": "在 DevOps 实践中，“基础设施即代码”（IaC）指用版本化的代码/配置文件来定义和管理基础设施，而不是靠手工在控制台点击配置。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。IaC 用 Terraform、Ansible、CloudFormation、Dockerfile/Compose 等把服务器、网络、中间件的期望状态写成代码，纳入 Git 版本管理，配合流水线自动施工。收益是环境可复现、变更可审计可回滚、消除“雪花服务器”和手工配置漂移。",
+    "tags": ["DevOps", "IaC"],
+    "difficulty": "medium",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-docker-devops-q-23",
+    "slug": "question-23",
+    "type": "short",
+    "stem": "构建镜像时，用于告诉 Docker 哪些文件不要发送到构建上下文（类似 .gitignore 作用）的文件名是什么？",
+    "options": [],
+    "answer": [".dockerignore|dockerignore"],
+    "explanation": "答案是 .dockerignore。它放在构建上下文根目录，语法类似 .gitignore，用于排除 .git、node_modules、日志、本地配置等无关文件。作用有三：加快上下文传输和构建速度、避免敏感文件（如 .env、密钥）被 COPY 进镜像、防止无关文件变动击穿构建缓存。",
+    "tags": ["Dockerfile", "构建"],
+    "difficulty": "easy",
+    "chapter": "mod-docker-devops-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-docker-devops-q-24",
+    "slug": "question-24",
+    "type": "short",
+    "stem": "查看当前所有容器（包括已停止的）应使用的 docker 命令是什么？（写出完整命令）",
+    "options": [],
+    "answer": ["docker ps -a|docker ps --all|docker container ls -a|docker container ls --all|docker container ps -a"],
+    "explanation": "答案是 docker ps -a（或等价的 docker container ls -a）。docker ps 默认只显示运行中的容器，-a/--all 才会把 Exited、Created 状态的容器一并列出，是排查“容器启动即退出”类问题的第一步，可配合 docker logs 与 docker inspect 进一步定位。",
+    "tags": ["Docker命令"],
+    "difficulty": "easy",
+    "chapter": "mod-docker-devops-c-1",
+    "knowledge_points": [],
+    "estimated_time": 1
   }
 ]

@@ -27,15 +27,15 @@
   "portalUrl": "https://openskill-galaxy.github.io/",
   "status": "stable",
   "stats": {
-    "courses": 14,
-    "lessons": 182,
-    "knowledgePoints": 740,
-    "questions": 3700,
+    "courses": 2,
+    "lessons": 4,
+    "knowledgePoints": 810,
+    "questions": 4,
     "cases": 260,
-    "exams": 100,
-    "routes": 35,
+    "exams": 2,
+    "routes": 2,
     "glossary": 360,
     "faqs": 210,
-    "tags": 149
+    "tags": 357
   }
 }
