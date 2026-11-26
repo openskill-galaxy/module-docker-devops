@@ -1,48 +1,78 @@
 [
   {
     "id": "mod-docker-devops-c-1",
-    "title": "Docker 核心概念与容器管理",
+    "title": "容器底层原理与 Dockerfile 最佳工程",
     "slug": "course-1",
-    "summary": "学习 Docker 基础架构、常用生命周期命令与日志资源监控。",
+    "summary": "理解 Namespace 隔离、Cgroups 资源限制与 OverlayFS 联合文件系统，写出层缓存命中率极高的多阶段 Dockerfile。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 80,
+    "estimatedHours": 8,
     "lessons": [
       "mod-docker-devops-l-1",
       "mod-docker-devops-l-2"
     ],
     "tags": [
       "Docker",
-      "DevOps",
-      "容器",
-      "Dockerfile",
-      "Docker Compose",
-      "CI/CD",
-      "GitHub Actions",
-      "部署"
+      "Namespace",
+      "Cgroups",
+      "Dockerfile"
     ]
   },
   {
     "id": "mod-docker-devops-c-2",
-    "title": "Dockerfile 镜像构建实战",
+    "title": "容器网络、数据卷与 Compose 多服务编排",
     "slug": "course-2",
-    "summary": "掌握镜像分层原理、Dockerfile 指令集与多阶段构建优化。",
+    "summary": "掌握 Bridge/Host/None 网络模式与 DNS 服务发现，用 Docker Compose 健康检查与依赖顺序编排本地全栈环境。",
     "order": 2,
-    "difficulty": "easy",
-    "estimatedHours": 80,
+    "difficulty": "medium",
+    "estimatedHours": 10,
     "lessons": [
       "mod-docker-devops-l-3",
       "mod-docker-devops-l-4"
     ],
     "tags": [
-      "Docker",
-      "DevOps",
-      "容器",
-      "Dockerfile",
+      "Docker网络",
+      "Volume",
       "Docker Compose",
+      "Healthcheck"
+    ]
+  },
+  {
+    "id": "mod-docker-devops-c-3",
+    "title": "GitHub Actions CI/CD 流水线实战",
+    "slug": "course-3",
+    "summary": "设计带依赖缓存、矩阵测试、构建推送镜像与环境审批的现代 CI/CD 流水线，杜绝“在我电脑上是好的”。",
+    "order": 3,
+    "difficulty": "medium",
+    "estimatedHours": 10,
+    "lessons": [
+      "mod-docker-devops-l-5",
+      "mod-docker-devops-l-6"
+    ],
+    "tags": [
       "CI/CD",
       "GitHub Actions",
-      "部署"
+      "镜像构建",
+      "灰度发布"
+    ]
+  },
+  {
+    "id": "mod-docker-devops-c-4",
+    "title": "镜像安全加固、供应链扫描与生产运维",
+    "slug": "course-4",
+    "summary": "掌握非 root 运行、只读根文件系统、Trivy 漏洞扫描与日志轮转，防止容器逃逸与磁盘被打满。",
+    "order": 4,
+    "difficulty": "hard",
+    "estimatedHours": 10,
+    "lessons": [
+      "mod-docker-devops-l-7",
+      "mod-docker-devops-l-8"
+    ],
+    "tags": [
+      "容器安全",
+      "Distroless",
+      "Trivy",
+      "日志轮转"
     ]
   }
 ]

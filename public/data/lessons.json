@@ -3,44 +3,126 @@
     "id": "mod-docker-devops-l-1",
     "courseId": "mod-docker-devops-c-1",
     "order": 1,
-    "title": "容器的生命周期与运行控制",
+    "title": "容器不是轻量虚拟机：Namespace、Cgroups 与 OverlayFS",
     "slug": "lesson-1-1",
-    "summary": "深入学习 docker run, start, stop, kill 等命令的底层区别。",
-    "contentMarkdown": "# 容器的生命周期与运行控制\n          \n## 1. 概述与背景\n在进行 `Docker 与 DevOps 工程实践` 的开发实践中，`容器的生命周期与运行控制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```dockerfile\nFROM node:20-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM nginx:alpine\nCOPY --from=builder /app/dist /usr/share/nginx/html\nEXPOSE 80\nCMD [\"nginx\", \"-g\", \"daemon off;\"]\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "看透容器本质是受隔离与配额约束的宿主机进程，理解镜像分层复用如何节省 90% 磁盘与拉取带宽。",
+    "contentMarkdown": "# 容器不是轻量虚拟机：Namespace、Cgroups 与 OverlayFS\n\n## 1. 容器的三大 Linux 内核基石\n容器与宿主机共享同一个 Linux 内核，没有 Hypervisor 虚拟硬件层，因此启动只需毫秒级：\n- **Namespace（隔离视图）**：PID（独立进程号）、NET（独立网卡与端口）、MNT（独立挂载点）、UTS（主机名）与 USER 命名空间，让容器进程以为自己独占整台机器。\n- **Cgroups v2（资源配额）**：限制容器能使用的最大 CPU 核数、内存上限与磁盘 IOPS，防止单个异常容器把整台宿主机拖死。\n- **OverlayFS（联合只读层 + 可写层）**：镜像由多层只读 Layer 叠加而成，多个同镜像容器共享底层只读文件，各自仅维护顶部极薄的读写层（Copy-on-Write）。",
+    "knowledgePoints": [
+      "dk-kp-0003",
+      "dk-kp-0020",
+      "dk-kp-0014"
+    ],
+    "estimatedMinutes": 35
   },
   {
     "id": "mod-docker-devops-l-2",
     "courseId": "mod-docker-devops-c-1",
     "order": 2,
-    "title": "日志查看与交互式终端执行",
+    "title": "多阶段 Dockerfile 与极致构建缓存优化",
     "slug": "lesson-1-2",
-    "summary": "使用 docker logs, exec 命令排查容器内进程状态。",
-    "contentMarkdown": "# 日志查看与交互式终端执行\n          \n## 1. 概述与背景\n在进行 `Docker 与 DevOps 工程实践` 的开发实践中，`日志查看与交互式终端执行` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```dockerfile\nFROM node:20-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM nginx:alpine\nCOPY --from=builder /app/dist /usr/share/nginx/html\nEXPOSE 80\nCMD [\"nginx\", \"-g\", \"daemon off;\"]\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "把镜像体积从 1GB 压到 20MB，按变更频率排序指令最大化命中 BuildKit 缓存，并配好 `.dockerignore`。",
+    "contentMarkdown": "# 多阶段 Dockerfile 与极致构建缓存优化\n\n## 1. 决定构建速度的黄金法则：先拷贝依赖清单，再拷贝源码\nDocker 按行顺序校验缓存，一旦某层文件变化，其后所有层都会失效重建。必须把变化频率低的 `package.json` 放在 `COPY . .` 之前：\n\n```dockerfile\n# Stage 1: 构建阶段（含完整编译工具链）\nFROM node:22-alpine AS builder\nWORKDIR /app\nCOPY package.json package-lock.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\n# Stage 2: 运行阶段（仅保留构建产物与轻量运行时）\nFROM nginx:1.27-alpine\nCOPY --from=builder /app/dist /usr/share/nginx/html\nEXPOSE 80\n```\n\n> [!TIP]\n> 务必在项目根目录创建 `.dockerignore` 排除 `node_modules`、`.git`、`dist` 与本地 `.env`，否则每次 `docker build` 光打包发送上下文就会白白浪费几十秒，还可能把密钥误打进镜像！",
+    "knowledgePoints": [
+      "dk-kp-0015",
+      "dk-kp-0005",
+      "dk-kp-0004"
+    ],
+    "estimatedMinutes": 40
   },
   {
     "id": "mod-docker-devops-l-3",
     "courseId": "mod-docker-devops-c-2",
     "order": 1,
-    "title": "Dockerfile 指令深入解析",
+    "title": "容器网络模式、内置 DNS 与数据持久化选型",
     "slug": "lesson-2-1",
-    "summary": "全面掌握 FROM, RUN, CMD, ENTRYPOINT, COPY 等核心指令编写。",
-    "contentMarkdown": "# Dockerfile 指令深入解析\n          \n## 1. 概述与背景\n在进行 `Docker 与 DevOps 工程实践` 的开发实践中，`Dockerfile 指令深入解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```dockerfile\nFROM node:20-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM nginx:alpine\nCOPY --from=builder /app/dist /usr/share/nginx/html\nEXPOSE 80\nCMD [\"nginx\", \"-g\", \"daemon off;\"]\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "分清默认 bridge 与自定义 bridge 的最大差异（服务名自动解析），以及 Named Volume 与 Bind Mount 适用场景。",
+    "contentMarkdown": "# 容器网络模式、内置 DNS 与数据持久化选型\n\n## 1. 为什么一定要创建自定义 Bridge 网络？\nDocker 默认的 `bridge` 网络不支持按容器名互相访问；而创建**自定义网络**（`docker network create app-net`）后，Docker 内置 DNS 会自动将容器名解析为内网 IP，后端直接连接 `postgres:5432` 和 `redis:6379`，彻底告别硬编码 IP。\n\n## 2. 两种数据挂载对比\n\n| 挂载方式 | 宿主机路径管理 | 典型场景 |\n| :--- | :--- | :--- |\n| **Named Volume（命名卷）** | 由 Docker 引擎统一管理 | 数据库数据目录（MySQL/Postgres/Redis），备份迁移方便且跨平台性能好 |\n| **Bind Mount（绑定挂载）** | 显式指定宿主机绝对/相对路径 | 本地开发热更新挂载源码目录、只读挂载配置文件（`:ro`） |",
+    "knowledgePoints": [
+      "dk-kp-0013",
+      "dk-kp-0010"
+    ],
+    "estimatedMinutes": 35
   },
   {
     "id": "mod-docker-devops-l-4",
     "courseId": "mod-docker-devops-c-2",
     "order": 2,
-    "title": "多阶段构建 (Multi-stage) 最佳实践",
+    "title": "Docker Compose 健康检查与依赖启动编排",
     "slug": "lesson-2-2",
-    "summary": "如何将镜像体积缩小 90% 以上的生产级构建优化方案。",
-    "contentMarkdown": "# 多阶段构建 (Multi-stage) 最佳实践\n          \n## 1. 概述与背景\n在进行 `Docker 与 DevOps 工程实践` 的开发实践中，`多阶段构建 (Multi-stage) 最佳实践` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```dockerfile\nFROM node:20-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM nginx:alpine\nCOPY --from=builder /app/dist /usr/share/nginx/html\nEXPOSE 80\nCMD [\"nginx\", \"-g\", \"daemon off;\"]\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "解决经典的“数据库容器已启动但端口尚未就绪导致后端崩溃”问题，用 `healthcheck` + `service_healthy` 稳健拉起全栈。",
+    "contentMarkdown": "# Docker Compose 健康检查与依赖启动编排\n\n## 1. `depends_on` 默认只等容器启动，不等服务就绪！\n给数据库加上 `healthcheck`，并在后端服务中声明 `condition: service_healthy`，即可彻底根治启动竞态报错：\n\n```yaml\nservices:\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_PASSWORD: devpassword\n    volumes:\n      - pgdata:/var/lib/postgresql/data\n    healthcheck:\n      test: [\"CMD-SHELL\", \"pg_isready -U postgres\"]\n      interval: 5s\n      timeout: 3s\n      retries: 10\n\n  api:\n    build: .\n    depends_on:\n      db:\n        condition: service_healthy\n    ports:\n      - \"8080:8080\"\n\nvolumes:\n  pgdata:\n```",
+    "knowledgePoints": [
+      "dk-kp-0012",
+      "dk-kp-0018"
+    ],
+    "estimatedMinutes": 35
+  },
+  {
+    "id": "mod-docker-devops-l-5",
+    "courseId": "mod-docker-devops-c-3",
+    "order": 1,
+    "title": "GitHub Actions CI 流水线：缓存、矩阵与门禁",
+    "slug": "lesson-3-1",
+    "summary": "构建快速稳定的 PR 门禁流水线：并发取消过期跑批、依赖缓存、Lint/类型检查/单元测试全自动拦截。",
+    "contentMarkdown": "# GitHub Actions CI 流水线：缓存、矩阵与门禁\n\n## 1. 高效 CI 的四个关键设计\n1. **`concurrency` 自动取消旧提交**：同一个 PR 连续推两次代码时，自动取消上一次还在跑的旧 Workflow，节省大量算力。\n2. **固定依赖安装与缓存**：Node 使用 `npm ci` + `cache: npm`，确保与锁文件严格一致。\n3. **最小权限原则**：显式声明 `permissions: { contents: read }`。\n4. **快速失败顺序**：先跑耗时几秒的 Lint / Typecheck，再跑耗时的单测与构建。\n\n```yaml\nname: CI\non:\n  pull_request:\n  push:\n    branches: [main]\n\nconcurrency:\n  group: ci-${{ github.ref }}\n  cancel-in-progress: true\n\njobs:\n  verify:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-node@v4\n        with:\n          node-version: 22\n          cache: npm\n      - run: npm ci\n      - run: npm run lint && npm test && npm run build\n```",
+    "knowledgePoints": [
+      "dk-kp-0017",
+      "dk-kp-0016"
+    ],
+    "estimatedMinutes": 40,
+    "practiceQuestionIds": [
+      "mod-docker-devops-q-25"
+    ]
+  },
+  {
+    "id": "mod-docker-devops-l-6",
+    "courseId": "mod-docker-devops-c-3",
+    "order": 2,
+    "title": "持续交付（CD）：不可变镜像标签、蓝绿与金丝雀发布",
+    "slug": "lesson-3-2",
+    "summary": "彻底戒掉 `:latest` 不可回滚标签，掌握 Git SHA 版本化镜像与蓝绿/金丝雀零停机发布策略。",
+    "contentMarkdown": "# 持续交付（CD）：不可变镜像标签、蓝绿与金丝雀发布\n\n## 1. 严禁在生产环境部署 `:latest` 标签\n`:latest` 是可变的，出故障时根本不知道线上跑的是哪次提交，也无法一键回滚。生产镜像必须使用**不可变标签**（如 Git 短 SHA `app:sha-a1b2c3d` 或语义化版本 `v1.4.2`）。\n\n## 2. 三种零停机发布模式对比\n\n| 发布策略 | 核心机制 | 回滚速度 | 资源成本 |\n| :--- | :--- | :--- | :--- |\n| **滚动发布（Rolling）** | 逐批替换旧实例，保持最小可用副本 | 中等（需反向滚动） | 低（仅多 1–2 个临时副本） |\n| **蓝绿发布（Blue-Green）** | 准备完整新环境，流量一键切换 | **秒级回切** | 高（发布期双倍机器） |\n| **金丝雀发布（Canary）** | 先放 1% → 10% → 50% 流量观察错误率与 P99 | **秒级切回** | 低，爆炸半径最小 |",
+    "knowledgePoints": [
+      "dk-kp-0002",
+      "dk-kp-0016"
+    ],
+    "estimatedMinutes": 40,
+    "practiceQuestionIds": [
+      "mod-docker-devops-q-26"
+    ]
+  },
+  {
+    "id": "mod-docker-devops-l-7",
+    "courseId": "mod-docker-devops-c-4",
+    "order": 1,
+    "title": "容器安全加固：非 Root 用户、只读根与漏洞扫描",
+    "slug": "lesson-4-1",
+    "summary": "遵循最小权限基线，通过非特权用户、Distroless 基础镜像与 Trivy CI 阻断高危 CVE。",
+    "contentMarkdown": "# 容器安全加固：非 Root 用户、只读根与漏洞扫描\n\n## 1. 生产容器安全四条底线\n- **绝不以 `root` 运行应用**：在 Dockerfile 中显式创建普通用户并 `USER appuser`，即便应用存在 RCE 漏洞，攻击者也无法轻易提权。\n- **使用精简基础镜像（Alpine / Distroless）**：移除 `sh`、`apt`、`wget` 等非必要工具，极大缩小攻击面与 CVE 数量。\n- **只读根文件系统（`--read-only`）**：仅把 `/tmp` 挂载为内存临时盘，防止恶意脚本落盘篡改。\n- **CI 集成 Trivy 镜像扫描**：在镜像推送前自动扫描 OS 与依赖包漏洞，发现 `CRITICAL` 级可修复漏洞直接阻断发布。\n\n> [!WARNING]\n> 切勿用 `ENV` 或 `ARG` 把数据库密码、API Key 写进 Dockerfile！`docker history` 和镜像层会永久保留明文记录，敏感配置应通过运行时环境变量或密钥管理服务注入。",
+    "knowledgePoints": [
+      "dk-kp-0019",
+      "dk-kp-0002"
+    ],
+    "estimatedMinutes": 40,
+    "practiceQuestionIds": [
+      "mod-docker-devops-q-27"
+    ]
+  },
+  {
+    "id": "mod-docker-devops-l-8",
+    "courseId": "mod-docker-devops-c-4",
+    "order": 2,
+    "title": "容器日志轮转、资源限额与磁盘防爆运维",
+    "slug": "lesson-4-2",
+    "summary": "配置 `json-file` 日志切割上限、设置内存/CPU 硬限制，杜绝线上容器日志撑爆宿主机磁盘的经典事故。",
+    "contentMarkdown": "# 容器日志轮转、资源限额与磁盘防爆运维\n\n## 1. 线上最高发低级事故：容器日志打满根分区\nDocker 默认的 `json-file` 日志驱动**不限制单个日志文件大小**！一个疯狂打印报错栈的容器几小时就能把宿主机 100GB 磁盘写满。务必在 `/etc/docker/daemon.json` 或 Compose 中强制配置轮转上限：\n\n```json\n{\n  \"log-driver\": \"json-file\",\n  \"log-opts\": {\n    \"max-size\": \"50m\",\n    \"max-file\": \"3\"\n  }\n}\n```\n\n## 2. 遵循 12-Factor 日志与资源配额原则\n- 应用直接将 JSON 结构化日志打到 `stdout`/`stderr`，由宿主机日志采集器（Fluent Bit / Promtail）统一收集，避免容器内部自己写本地大文件。\n- 生产启动容器时务必指定 `--memory` 与 `--cpus` 上限，并定期通过 `docker system df` 与 `docker image prune` 清理悬空旧镜像。",
+    "knowledgePoints": [
+      "dk-kp-0008",
+      "dk-kp-0020"
+    ],
+    "estimatedMinutes": 35,
+    "practiceQuestionIds": [
+      "mod-docker-devops-q-28"
+    ]
   }
 ]

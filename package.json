@@ -2,7 +2,7 @@
   "name": "openskill-module-docker-devops",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenSkill Galaxy reusable static learning module template.",
+  "description": "面向开发运维和全栈学习者",
   "type": "module",
   "scripts": {
     "dev": "vite",

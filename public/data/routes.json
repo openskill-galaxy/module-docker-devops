@@ -2,58 +2,100 @@
   {
     "id": "mod-docker-devops-route-1",
     "slug": "professional-path",
-    "title": "Docker 与 DevOps 工程实践 专业级成长路线",
-    "summary": "带您由浅入深、由原理到实战系统通关 Docker 与 DevOps 工程实践 核心要点。",
+    "title": "Docker 与现代 DevOps 全链路实战路线",
+    "summary": "从容器内核原理与多阶段 Dockerfile、Compose 编排，到 GitHub Actions CI/CD、安全加固与线上运维的完整路径。",
     "steps": [
       {
         "order": 1,
-        "title": "容器的生命周期与运行控制",
-        "description": "学习课时: 深入学习 docker run, start, stop, kill 等命令的底层区别。",
+        "title": "容器不是轻量虚拟机：Namespace、Cgroups 与 OverlayFS",
+        "description": "建立容器隔离、配额与镜像分层复用的底层认知。",
         "courseId": "mod-docker-devops-c-1",
         "lessonId": "mod-docker-devops-l-1"
       },
       {
         "order": 2,
-        "title": "日志查看与交互式终端执行",
-        "description": "学习课时: 使用 docker logs, exec 命令排查容器内进程状态。",
+        "title": "多阶段 Dockerfile 与极致构建缓存优化",
+        "description": "写出构建飞快、体积缩小 90% 的生产级 Dockerfile。",
         "courseId": "mod-docker-devops-c-1",
         "lessonId": "mod-docker-devops-l-2"
       },
       {
         "order": 3,
-        "title": "Dockerfile 指令深入解析",
-        "description": "学习课时: 全面掌握 FROM, RUN, CMD, ENTRYPOINT, COPY 等核心指令编写。",
+        "title": "容器网络模式、内置 DNS 与数据持久化选型",
+        "description": "掌握自定义网络服务发现与 Volume/Bind Mount 选型。",
         "courseId": "mod-docker-devops-c-2",
         "lessonId": "mod-docker-devops-l-3"
       },
       {
         "order": 4,
-        "title": "多阶段构建 (Multi-stage) 最佳实践",
-        "description": "学习课时: 如何将镜像体积缩小 90% 以上的生产级构建优化方案。",
+        "title": "Docker Compose 健康检查与依赖启动编排",
+        "description": "用 service_healthy 根治多容器启动竞态报错。",
         "courseId": "mod-docker-devops-c-2",
         "lessonId": "mod-docker-devops-l-4"
+      },
+      {
+        "order": 5,
+        "title": "GitHub Actions CI 流水线：缓存、矩阵与门禁",
+        "description": "搭建快速稳定的 PR 自动化检查与缓存流水线。",
+        "courseId": "mod-docker-devops-c-3",
+        "lessonId": "mod-docker-devops-l-5"
+      },
+      {
+        "order": 6,
+        "title": "持续交付（CD）：不可变镜像标签、蓝绿与金丝雀发布",
+        "description": "建立可秒级回滚的现代零停机发布体系。",
+        "courseId": "mod-docker-devops-c-3",
+        "lessonId": "mod-docker-devops-l-6"
+      },
+      {
+        "order": 7,
+        "title": "容器安全加固：非 Root 用户、只读根与漏洞扫描",
+        "description": "落实最小权限安全基线与镜像供应链扫描。",
+        "courseId": "mod-docker-devops-c-4",
+        "lessonId": "mod-docker-devops-l-7"
+      },
+      {
+        "order": 8,
+        "title": "容器日志轮转、资源限额与磁盘防爆运维",
+        "description": "杜绝线上容器日志撑爆磁盘与资源失控。",
+        "courseId": "mod-docker-devops-c-4",
+        "lessonId": "mod-docker-devops-l-8"
       }
     ]
   },
   {
     "id": "mod-docker-devops-route-2",
     "slug": "quick-start-path",
-    "title": "Docker 与 DevOps 工程实践 快速通关极速路线",
-    "summary": "专为快速开发或面试突击设计的速成学习路径。",
+    "title": "Docker 生产落地 4 课速成路线",
+    "summary": "聚焦日常工程最高频的 Dockerfile 优化、Compose 编排、CI 流水线与安全防爆运维。",
     "steps": [
       {
         "order": 1,
-        "title": "容器的生命周期与运行控制",
-        "description": "学习课时: 深入学习 docker run, start, stop, kill 等命令的底层区别。",
+        "title": "多阶段 Dockerfile 与极致构建缓存优化",
+        "description": "立刻把项目镜像体积和构建时间压到极致。",
         "courseId": "mod-docker-devops-c-1",
-        "lessonId": "mod-docker-devops-l-1"
+        "lessonId": "mod-docker-devops-l-2"
+      },
+      {
+        "order": 2,
+        "title": "Docker Compose 健康检查与依赖启动编排",
+        "description": "一键拉起可靠本地开发与集成测试环境。",
+        "courseId": "mod-docker-devops-c-2",
+        "lessonId": "mod-docker-devops-l-4"
       },
       {
         "order": 3,
-        "title": "Dockerfile 指令深入解析",
-        "description": "学习课时: 全面掌握 FROM, RUN, CMD, ENTRYPOINT, COPY 等核心指令编写。",
-        "courseId": "mod-docker-devops-c-2",
-        "lessonId": "mod-docker-devops-l-3"
+        "title": "GitHub Actions CI 流水线：缓存、矩阵与门禁",
+        "description": "自动化拦截低级错误与构建回归。",
+        "courseId": "mod-docker-devops-c-3",
+        "lessonId": "mod-docker-devops-l-5"
+      },
+      {
+        "order": 4,
+        "title": "容器日志轮转、资源限额与磁盘防爆运维",
+        "description": "避开线上最容易踩的容器运维坑。",
+        "courseId": "mod-docker-devops-c-4",
+        "lessonId": "mod-docker-devops-l-8"
       }
     ]
   }

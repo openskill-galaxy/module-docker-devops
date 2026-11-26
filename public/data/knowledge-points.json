@@ -71,13 +71,25 @@
       "Docker"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-docker-devops-q-4",
+      "mod-docker-devops-q-5",
+      "mod-docker-devops-q-6",
+      "mod-docker-devops-q-20",
+      "mod-docker-devops-q-23"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "Dockerfile",
     "summary": "构建镜像的脚本",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-docker-devops-q-4",
+      "mod-docker-devops-q-5",
+      "mod-docker-devops-q-6",
+      "mod-docker-devops-q-20",
+      "mod-docker-devops-q-23"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Dockerfile\n\n构建镜像的脚本",
@@ -218,13 +230,17 @@
       "Docker"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-docker-devops-q-9"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "端口映射",
     "summary": "宿主机端口到容器端口",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-docker-devops-q-9"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 端口映射\n\n宿主机端口到容器端口",
@@ -239,13 +255,17 @@
       "Docker"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-docker-devops-q-11"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "Docker Compose",
     "summary": "多容器编排工具",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-docker-devops-q-11"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker Compose\n\n多容器编排工具",
@@ -281,13 +301,17 @@
       "Docker"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-docker-devops-q-7"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "镜像分层",
     "summary": "UnionFS分层结构",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-docker-devops-q-7"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 镜像分层\n\nUnionFS分层结构",
@@ -302,13 +326,17 @@
       "Docker"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-docker-devops-q-6"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "多阶段构建",
     "summary": "优化镜像大小",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-docker-devops-q-6"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 多阶段构建\n\n优化镜像大小",
@@ -323,17 +351,25 @@
       "Docker"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-docker-devops-q-12",
+      "mod-docker-devops-q-13",
+      "mod-docker-devops-q-17"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "CI/CD",
     "summary": "持续集成持续部署",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-docker-devops-q-12",
+      "mod-docker-devops-q-13",
+      "mod-docker-devops-q-17"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CI/CD\n\n持续集成持续部署",
-    "slug": "ci/cd"
+    "slug": "ci-cd"
   },
   {
     "id": "dk-kp-0017",
@@ -344,13 +380,17 @@
       "Docker"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-docker-devops-q-13"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "GitHub Actions",
     "summary": "自动化工作流",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-docker-devops-q-13"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# GitHub Actions\n\n自动化工作流",
@@ -438,7 +478,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念21\n\nDocker概念说明",
-    "slug": "docker概念21"
+    "slug": "docker概念21",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0022",
@@ -459,7 +500,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念22\n\nDocker概念说明",
-    "slug": "docker概念22"
+    "slug": "docker概念22",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0023",
@@ -480,7 +522,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念23\n\nDocker概念说明",
-    "slug": "docker概念23"
+    "slug": "docker概念23",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0024",
@@ -501,7 +544,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念24\n\nDocker概念说明",
-    "slug": "docker概念24"
+    "slug": "docker概念24",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0025",
@@ -522,7 +566,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念25\n\nDocker概念说明",
-    "slug": "docker概念25"
+    "slug": "docker概念25",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0026",
@@ -543,7 +588,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念26\n\nDocker概念说明",
-    "slug": "docker概念26"
+    "slug": "docker概念26",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0027",
@@ -564,7 +610,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念27\n\nDocker概念说明",
-    "slug": "docker概念27"
+    "slug": "docker概念27",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0028",
@@ -585,7 +632,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念28\n\nDocker概念说明",
-    "slug": "docker概念28"
+    "slug": "docker概念28",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0029",
@@ -606,7 +654,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念29\n\nDocker概念说明",
-    "slug": "docker概念29"
+    "slug": "docker概念29",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0030",
@@ -627,7 +676,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念30\n\nDocker概念说明",
-    "slug": "docker概念30"
+    "slug": "docker概念30",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0031",
@@ -648,7 +698,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念31\n\nDocker概念说明",
-    "slug": "docker概念31"
+    "slug": "docker概念31",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0032",
@@ -669,7 +720,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念32\n\nDocker概念说明",
-    "slug": "docker概念32"
+    "slug": "docker概念32",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0033",
@@ -690,7 +742,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念33\n\nDocker概念说明",
-    "slug": "docker概念33"
+    "slug": "docker概念33",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0034",
@@ -711,7 +764,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念34\n\nDocker概念说明",
-    "slug": "docker概念34"
+    "slug": "docker概念34",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0035",
@@ -732,7 +786,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念35\n\nDocker概念说明",
-    "slug": "docker概念35"
+    "slug": "docker概念35",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0036",
@@ -753,7 +808,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念36\n\nDocker概念说明",
-    "slug": "docker概念36"
+    "slug": "docker概念36",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0037",
@@ -774,7 +830,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念37\n\nDocker概念说明",
-    "slug": "docker概念37"
+    "slug": "docker概念37",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0038",
@@ -795,7 +852,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念38\n\nDocker概念说明",
-    "slug": "docker概念38"
+    "slug": "docker概念38",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0039",
@@ -816,7 +874,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念39\n\nDocker概念说明",
-    "slug": "docker概念39"
+    "slug": "docker概念39",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0040",
@@ -837,7 +896,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念40\n\nDocker概念说明",
-    "slug": "docker概念40"
+    "slug": "docker概念40",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0041",
@@ -858,7 +918,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念41\n\nDocker概念说明",
-    "slug": "docker概念41"
+    "slug": "docker概念41",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0042",
@@ -879,7 +940,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念42\n\nDocker概念说明",
-    "slug": "docker概念42"
+    "slug": "docker概念42",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0043",
@@ -900,7 +962,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念43\n\nDocker概念说明",
-    "slug": "docker概念43"
+    "slug": "docker概念43",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0044",
@@ -921,7 +984,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念44\n\nDocker概念说明",
-    "slug": "docker概念44"
+    "slug": "docker概念44",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0045",
@@ -942,7 +1006,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念45\n\nDocker概念说明",
-    "slug": "docker概念45"
+    "slug": "docker概念45",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0046",
@@ -963,7 +1028,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念46\n\nDocker概念说明",
-    "slug": "docker概念46"
+    "slug": "docker概念46",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0047",
@@ -984,7 +1050,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念47\n\nDocker概念说明",
-    "slug": "docker概念47"
+    "slug": "docker概念47",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0048",
@@ -1005,7 +1072,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念48\n\nDocker概念说明",
-    "slug": "docker概念48"
+    "slug": "docker概念48",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0049",
@@ -1026,7 +1094,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念49\n\nDocker概念说明",
-    "slug": "docker概念49"
+    "slug": "docker概念49",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0050",
@@ -1047,7 +1116,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念50\n\nDocker概念说明",
-    "slug": "docker概念50"
+    "slug": "docker概念50",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0051",
@@ -1068,7 +1138,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念51\n\nDocker概念说明",
-    "slug": "docker概念51"
+    "slug": "docker概念51",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0052",
@@ -1089,7 +1160,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念52\n\nDocker概念说明",
-    "slug": "docker概念52"
+    "slug": "docker概念52",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0053",
@@ -1110,7 +1182,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念53\n\nDocker概念说明",
-    "slug": "docker概念53"
+    "slug": "docker概念53",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0054",
@@ -1131,7 +1204,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念54\n\nDocker概念说明",
-    "slug": "docker概念54"
+    "slug": "docker概念54",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0055",
@@ -1152,7 +1226,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念55\n\nDocker概念说明",
-    "slug": "docker概念55"
+    "slug": "docker概念55",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0056",
@@ -1173,7 +1248,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念56\n\nDocker概念说明",
-    "slug": "docker概念56"
+    "slug": "docker概念56",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0057",
@@ -1194,7 +1270,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念57\n\nDocker概念说明",
-    "slug": "docker概念57"
+    "slug": "docker概念57",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0058",
@@ -1215,7 +1292,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念58\n\nDocker概念说明",
-    "slug": "docker概念58"
+    "slug": "docker概念58",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0059",
@@ -1236,7 +1314,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念59\n\nDocker概念说明",
-    "slug": "docker概念59"
+    "slug": "docker概念59",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0060",
@@ -1257,7 +1336,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念60\n\nDocker概念说明",
-    "slug": "docker概念60"
+    "slug": "docker概念60",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0061",
@@ -1278,7 +1358,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念61\n\nDocker概念说明",
-    "slug": "docker概念61"
+    "slug": "docker概念61",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0062",
@@ -1299,7 +1380,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念62\n\nDocker概念说明",
-    "slug": "docker概念62"
+    "slug": "docker概念62",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0063",
@@ -1320,7 +1402,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念63\n\nDocker概念说明",
-    "slug": "docker概念63"
+    "slug": "docker概念63",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0064",
@@ -1341,7 +1424,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念64\n\nDocker概念说明",
-    "slug": "docker概念64"
+    "slug": "docker概念64",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0065",
@@ -1362,7 +1446,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念65\n\nDocker概念说明",
-    "slug": "docker概念65"
+    "slug": "docker概念65",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0066",
@@ -1383,7 +1468,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念66\n\nDocker概念说明",
-    "slug": "docker概念66"
+    "slug": "docker概念66",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0067",
@@ -1404,7 +1490,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念67\n\nDocker概念说明",
-    "slug": "docker概念67"
+    "slug": "docker概念67",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0068",
@@ -1425,7 +1512,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念68\n\nDocker概念说明",
-    "slug": "docker概念68"
+    "slug": "docker概念68",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0069",
@@ -1446,7 +1534,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念69\n\nDocker概念说明",
-    "slug": "docker概念69"
+    "slug": "docker概念69",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0070",
@@ -1467,7 +1556,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念70\n\nDocker概念说明",
-    "slug": "docker概念70"
+    "slug": "docker概念70",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0071",
@@ -1488,7 +1578,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念71\n\nDocker概念说明",
-    "slug": "docker概念71"
+    "slug": "docker概念71",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0072",
@@ -1509,7 +1600,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念72\n\nDocker概念说明",
-    "slug": "docker概念72"
+    "slug": "docker概念72",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0073",
@@ -1530,7 +1622,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念73\n\nDocker概念说明",
-    "slug": "docker概念73"
+    "slug": "docker概念73",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0074",
@@ -1551,7 +1644,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念74\n\nDocker概念说明",
-    "slug": "docker概念74"
+    "slug": "docker概念74",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0075",
@@ -1572,7 +1666,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念75\n\nDocker概念说明",
-    "slug": "docker概念75"
+    "slug": "docker概念75",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0076",
@@ -1593,7 +1688,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念76\n\nDocker概念说明",
-    "slug": "docker概念76"
+    "slug": "docker概念76",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0077",
@@ -1614,7 +1710,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念77\n\nDocker概念说明",
-    "slug": "docker概念77"
+    "slug": "docker概念77",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0078",
@@ -1635,7 +1732,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念78\n\nDocker概念说明",
-    "slug": "docker概念78"
+    "slug": "docker概念78",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0079",
@@ -1656,7 +1754,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念79\n\nDocker概念说明",
-    "slug": "docker概念79"
+    "slug": "docker概念79",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0080",
@@ -1677,7 +1776,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念80\n\nDocker概念说明",
-    "slug": "docker概念80"
+    "slug": "docker概念80",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0081",
@@ -1698,7 +1798,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念81\n\nDocker概念说明",
-    "slug": "docker概念81"
+    "slug": "docker概念81",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0082",
@@ -1719,7 +1820,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念82\n\nDocker概念说明",
-    "slug": "docker概念82"
+    "slug": "docker概念82",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0083",
@@ -1740,7 +1842,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念83\n\nDocker概念说明",
-    "slug": "docker概念83"
+    "slug": "docker概念83",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0084",
@@ -1761,7 +1864,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念84\n\nDocker概念说明",
-    "slug": "docker概念84"
+    "slug": "docker概念84",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0085",
@@ -1782,7 +1886,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念85\n\nDocker概念说明",
-    "slug": "docker概念85"
+    "slug": "docker概念85",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0086",
@@ -1803,7 +1908,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念86\n\nDocker概念说明",
-    "slug": "docker概念86"
+    "slug": "docker概念86",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0087",
@@ -1824,7 +1930,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念87\n\nDocker概念说明",
-    "slug": "docker概念87"
+    "slug": "docker概念87",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0088",
@@ -1845,7 +1952,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念88\n\nDocker概念说明",
-    "slug": "docker概念88"
+    "slug": "docker概念88",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0089",
@@ -1866,7 +1974,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念89\n\nDocker概念说明",
-    "slug": "docker概念89"
+    "slug": "docker概念89",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0090",
@@ -1887,7 +1996,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念90\n\nDocker概念说明",
-    "slug": "docker概念90"
+    "slug": "docker概念90",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0091",
@@ -1908,7 +2018,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念91\n\nDocker概念说明",
-    "slug": "docker概念91"
+    "slug": "docker概念91",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0092",
@@ -1929,7 +2040,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念92\n\nDocker概念说明",
-    "slug": "docker概念92"
+    "slug": "docker概念92",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0093",
@@ -1950,7 +2062,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念93\n\nDocker概念说明",
-    "slug": "docker概念93"
+    "slug": "docker概念93",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0094",
@@ -1971,7 +2084,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念94\n\nDocker概念说明",
-    "slug": "docker概念94"
+    "slug": "docker概念94",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0095",
@@ -1992,7 +2106,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念95\n\nDocker概念说明",
-    "slug": "docker概念95"
+    "slug": "docker概念95",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0096",
@@ -2013,7 +2128,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念96\n\nDocker概念说明",
-    "slug": "docker概念96"
+    "slug": "docker概念96",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0097",
@@ -2034,7 +2150,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念97\n\nDocker概念说明",
-    "slug": "docker概念97"
+    "slug": "docker概念97",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0098",
@@ -2055,7 +2172,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念98\n\nDocker概念说明",
-    "slug": "docker概念98"
+    "slug": "docker概念98",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0099",
@@ -2076,7 +2194,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念99\n\nDocker概念说明",
-    "slug": "docker概念99"
+    "slug": "docker概念99",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0100",
@@ -2097,7 +2216,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念100\n\nDocker概念说明",
-    "slug": "docker概念100"
+    "slug": "docker概念100",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0101",
@@ -2118,7 +2238,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念101\n\nDocker概念说明",
-    "slug": "docker概念101"
+    "slug": "docker概念101",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0102",
@@ -2139,7 +2260,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念102\n\nDocker概念说明",
-    "slug": "docker概念102"
+    "slug": "docker概念102",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0103",
@@ -2160,7 +2282,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念103\n\nDocker概念说明",
-    "slug": "docker概念103"
+    "slug": "docker概念103",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0104",
@@ -2181,7 +2304,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念104\n\nDocker概念说明",
-    "slug": "docker概念104"
+    "slug": "docker概念104",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0105",
@@ -2202,7 +2326,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念105\n\nDocker概念说明",
-    "slug": "docker概念105"
+    "slug": "docker概念105",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0106",
@@ -2223,7 +2348,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念106\n\nDocker概念说明",
-    "slug": "docker概念106"
+    "slug": "docker概念106",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0107",
@@ -2244,7 +2370,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念107\n\nDocker概念说明",
-    "slug": "docker概念107"
+    "slug": "docker概念107",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0108",
@@ -2265,7 +2392,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念108\n\nDocker概念说明",
-    "slug": "docker概念108"
+    "slug": "docker概念108",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0109",
@@ -2286,7 +2414,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念109\n\nDocker概念说明",
-    "slug": "docker概念109"
+    "slug": "docker概念109",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0110",
@@ -2307,7 +2436,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念110\n\nDocker概念说明",
-    "slug": "docker概念110"
+    "slug": "docker概念110",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0111",
@@ -2328,7 +2458,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念111\n\nDocker概念说明",
-    "slug": "docker概念111"
+    "slug": "docker概念111",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0112",
@@ -2349,7 +2480,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念112\n\nDocker概念说明",
-    "slug": "docker概念112"
+    "slug": "docker概念112",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0113",
@@ -2370,7 +2502,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念113\n\nDocker概念说明",
-    "slug": "docker概念113"
+    "slug": "docker概念113",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0114",
@@ -2391,7 +2524,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念114\n\nDocker概念说明",
-    "slug": "docker概念114"
+    "slug": "docker概念114",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0115",
@@ -2412,7 +2546,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念115\n\nDocker概念说明",
-    "slug": "docker概念115"
+    "slug": "docker概念115",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0116",
@@ -2433,7 +2568,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念116\n\nDocker概念说明",
-    "slug": "docker概念116"
+    "slug": "docker概念116",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0117",
@@ -2454,7 +2590,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念117\n\nDocker概念说明",
-    "slug": "docker概念117"
+    "slug": "docker概念117",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0118",
@@ -2475,7 +2612,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念118\n\nDocker概念说明",
-    "slug": "docker概念118"
+    "slug": "docker概念118",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0119",
@@ -2496,7 +2634,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念119\n\nDocker概念说明",
-    "slug": "docker概念119"
+    "slug": "docker概念119",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0120",
@@ -2517,7 +2656,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念120\n\nDocker概念说明",
-    "slug": "docker概念120"
+    "slug": "docker概念120",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0121",
@@ -2538,7 +2678,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念121\n\nDocker概念说明",
-    "slug": "docker概念121"
+    "slug": "docker概念121",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0122",
@@ -2559,7 +2700,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念122\n\nDocker概念说明",
-    "slug": "docker概念122"
+    "slug": "docker概念122",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0123",
@@ -2580,7 +2722,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念123\n\nDocker概念说明",
-    "slug": "docker概念123"
+    "slug": "docker概念123",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0124",
@@ -2601,7 +2744,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念124\n\nDocker概念说明",
-    "slug": "docker概念124"
+    "slug": "docker概念124",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0125",
@@ -2622,7 +2766,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念125\n\nDocker概念说明",
-    "slug": "docker概念125"
+    "slug": "docker概念125",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0126",
@@ -2643,7 +2788,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念126\n\nDocker概念说明",
-    "slug": "docker概念126"
+    "slug": "docker概念126",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0127",
@@ -2664,7 +2810,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念127\n\nDocker概念说明",
-    "slug": "docker概念127"
+    "slug": "docker概念127",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0128",
@@ -2685,7 +2832,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念128\n\nDocker概念说明",
-    "slug": "docker概念128"
+    "slug": "docker概念128",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0129",
@@ -2706,7 +2854,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念129\n\nDocker概念说明",
-    "slug": "docker概念129"
+    "slug": "docker概念129",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0130",
@@ -2727,7 +2876,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念130\n\nDocker概念说明",
-    "slug": "docker概念130"
+    "slug": "docker概念130",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0131",
@@ -2748,7 +2898,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念131\n\nDocker概念说明",
-    "slug": "docker概念131"
+    "slug": "docker概念131",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0132",
@@ -2769,7 +2920,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念132\n\nDocker概念说明",
-    "slug": "docker概念132"
+    "slug": "docker概念132",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0133",
@@ -2790,7 +2942,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念133\n\nDocker概念说明",
-    "slug": "docker概念133"
+    "slug": "docker概念133",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0134",
@@ -2811,7 +2964,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念134\n\nDocker概念说明",
-    "slug": "docker概念134"
+    "slug": "docker概念134",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0135",
@@ -2832,7 +2986,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念135\n\nDocker概念说明",
-    "slug": "docker概念135"
+    "slug": "docker概念135",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0136",
@@ -2853,7 +3008,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念136\n\nDocker概念说明",
-    "slug": "docker概念136"
+    "slug": "docker概念136",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0137",
@@ -2874,7 +3030,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念137\n\nDocker概念说明",
-    "slug": "docker概念137"
+    "slug": "docker概念137",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0138",
@@ -2895,7 +3052,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念138\n\nDocker概念说明",
-    "slug": "docker概念138"
+    "slug": "docker概念138",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0139",
@@ -2916,7 +3074,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念139\n\nDocker概念说明",
-    "slug": "docker概念139"
+    "slug": "docker概念139",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0140",
@@ -2937,7 +3096,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念140\n\nDocker概念说明",
-    "slug": "docker概念140"
+    "slug": "docker概念140",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0141",
@@ -2958,7 +3118,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念141\n\nDocker概念说明",
-    "slug": "docker概念141"
+    "slug": "docker概念141",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0142",
@@ -2979,7 +3140,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念142\n\nDocker概念说明",
-    "slug": "docker概念142"
+    "slug": "docker概念142",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0143",
@@ -3000,7 +3162,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念143\n\nDocker概念说明",
-    "slug": "docker概念143"
+    "slug": "docker概念143",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0144",
@@ -3021,7 +3184,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念144\n\nDocker概念说明",
-    "slug": "docker概念144"
+    "slug": "docker概念144",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0145",
@@ -3042,7 +3206,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念145\n\nDocker概念说明",
-    "slug": "docker概念145"
+    "slug": "docker概念145",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0146",
@@ -3063,7 +3228,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念146\n\nDocker概念说明",
-    "slug": "docker概念146"
+    "slug": "docker概念146",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0147",
@@ -3084,7 +3250,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念147\n\nDocker概念说明",
-    "slug": "docker概念147"
+    "slug": "docker概念147",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0148",
@@ -3105,7 +3272,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念148\n\nDocker概念说明",
-    "slug": "docker概念148"
+    "slug": "docker概念148",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0149",
@@ -3126,7 +3294,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念149\n\nDocker概念说明",
-    "slug": "docker概念149"
+    "slug": "docker概念149",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0150",
@@ -3147,7 +3316,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念150\n\nDocker概念说明",
-    "slug": "docker概念150"
+    "slug": "docker概念150",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0151",
@@ -3168,7 +3338,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念151\n\nDocker概念说明",
-    "slug": "docker概念151"
+    "slug": "docker概念151",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0152",
@@ -3189,7 +3360,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念152\n\nDocker概念说明",
-    "slug": "docker概念152"
+    "slug": "docker概念152",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0153",
@@ -3210,7 +3382,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念153\n\nDocker概念说明",
-    "slug": "docker概念153"
+    "slug": "docker概念153",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0154",
@@ -3231,7 +3404,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念154\n\nDocker概念说明",
-    "slug": "docker概念154"
+    "slug": "docker概念154",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0155",
@@ -3252,7 +3426,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念155\n\nDocker概念说明",
-    "slug": "docker概念155"
+    "slug": "docker概念155",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0156",
@@ -3273,7 +3448,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念156\n\nDocker概念说明",
-    "slug": "docker概念156"
+    "slug": "docker概念156",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0157",
@@ -3294,7 +3470,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念157\n\nDocker概念说明",
-    "slug": "docker概念157"
+    "slug": "docker概念157",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0158",
@@ -3315,7 +3492,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念158\n\nDocker概念说明",
-    "slug": "docker概念158"
+    "slug": "docker概念158",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0159",
@@ -3336,7 +3514,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念159\n\nDocker概念说明",
-    "slug": "docker概念159"
+    "slug": "docker概念159",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0160",
@@ -3357,7 +3536,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念160\n\nDocker概念说明",
-    "slug": "docker概念160"
+    "slug": "docker概念160",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0161",
@@ -3378,7 +3558,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念161\n\nDocker概念说明",
-    "slug": "docker概念161"
+    "slug": "docker概念161",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0162",
@@ -3399,7 +3580,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念162\n\nDocker概念说明",
-    "slug": "docker概念162"
+    "slug": "docker概念162",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0163",
@@ -3420,7 +3602,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念163\n\nDocker概念说明",
-    "slug": "docker概念163"
+    "slug": "docker概念163",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0164",
@@ -3441,7 +3624,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念164\n\nDocker概念说明",
-    "slug": "docker概念164"
+    "slug": "docker概念164",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0165",
@@ -3462,7 +3646,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念165\n\nDocker概念说明",
-    "slug": "docker概念165"
+    "slug": "docker概念165",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0166",
@@ -3483,7 +3668,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念166\n\nDocker概念说明",
-    "slug": "docker概念166"
+    "slug": "docker概念166",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0167",
@@ -3504,7 +3690,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念167\n\nDocker概念说明",
-    "slug": "docker概念167"
+    "slug": "docker概念167",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0168",
@@ -3525,7 +3712,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念168\n\nDocker概念说明",
-    "slug": "docker概念168"
+    "slug": "docker概念168",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0169",
@@ -3546,7 +3734,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念169\n\nDocker概念说明",
-    "slug": "docker概念169"
+    "slug": "docker概念169",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0170",
@@ -3567,7 +3756,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念170\n\nDocker概念说明",
-    "slug": "docker概念170"
+    "slug": "docker概念170",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0171",
@@ -3588,7 +3778,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念171\n\nDocker概念说明",
-    "slug": "docker概念171"
+    "slug": "docker概念171",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0172",
@@ -3609,7 +3800,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念172\n\nDocker概念说明",
-    "slug": "docker概念172"
+    "slug": "docker概念172",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0173",
@@ -3630,7 +3822,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念173\n\nDocker概念说明",
-    "slug": "docker概念173"
+    "slug": "docker概念173",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0174",
@@ -3651,7 +3844,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念174\n\nDocker概念说明",
-    "slug": "docker概念174"
+    "slug": "docker概念174",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0175",
@@ -3672,7 +3866,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念175\n\nDocker概念说明",
-    "slug": "docker概念175"
+    "slug": "docker概念175",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0176",
@@ -3693,7 +3888,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念176\n\nDocker概念说明",
-    "slug": "docker概念176"
+    "slug": "docker概念176",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0177",
@@ -3714,7 +3910,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念177\n\nDocker概念说明",
-    "slug": "docker概念177"
+    "slug": "docker概念177",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0178",
@@ -3735,7 +3932,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念178\n\nDocker概念说明",
-    "slug": "docker概念178"
+    "slug": "docker概念178",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0179",
@@ -3756,7 +3954,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念179\n\nDocker概念说明",
-    "slug": "docker概念179"
+    "slug": "docker概念179",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0180",
@@ -3777,7 +3976,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念180\n\nDocker概念说明",
-    "slug": "docker概念180"
+    "slug": "docker概念180",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0181",
@@ -3798,7 +3998,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念181\n\nDocker概念说明",
-    "slug": "docker概念181"
+    "slug": "docker概念181",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0182",
@@ -3819,7 +4020,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念182\n\nDocker概念说明",
-    "slug": "docker概念182"
+    "slug": "docker概念182",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0183",
@@ -3840,7 +4042,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念183\n\nDocker概念说明",
-    "slug": "docker概念183"
+    "slug": "docker概念183",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0184",
@@ -3861,7 +4064,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念184\n\nDocker概念说明",
-    "slug": "docker概念184"
+    "slug": "docker概念184",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0185",
@@ -3882,7 +4086,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念185\n\nDocker概念说明",
-    "slug": "docker概念185"
+    "slug": "docker概念185",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0186",
@@ -3903,7 +4108,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念186\n\nDocker概念说明",
-    "slug": "docker概念186"
+    "slug": "docker概念186",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0187",
@@ -3924,7 +4130,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念187\n\nDocker概念说明",
-    "slug": "docker概念187"
+    "slug": "docker概念187",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0188",
@@ -3945,7 +4152,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念188\n\nDocker概念说明",
-    "slug": "docker概念188"
+    "slug": "docker概念188",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0189",
@@ -3966,7 +4174,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念189\n\nDocker概念说明",
-    "slug": "docker概念189"
+    "slug": "docker概念189",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0190",
@@ -3987,7 +4196,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念190\n\nDocker概念说明",
-    "slug": "docker概念190"
+    "slug": "docker概念190",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0191",
@@ -4008,7 +4218,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念191\n\nDocker概念说明",
-    "slug": "docker概念191"
+    "slug": "docker概念191",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0192",
@@ -4029,7 +4240,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念192\n\nDocker概念说明",
-    "slug": "docker概念192"
+    "slug": "docker概念192",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0193",
@@ -4050,7 +4262,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念193\n\nDocker概念说明",
-    "slug": "docker概念193"
+    "slug": "docker概念193",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0194",
@@ -4071,7 +4284,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念194\n\nDocker概念说明",
-    "slug": "docker概念194"
+    "slug": "docker概念194",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0195",
@@ -4092,7 +4306,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念195\n\nDocker概念说明",
-    "slug": "docker概念195"
+    "slug": "docker概念195",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0196",
@@ -4113,7 +4328,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念196\n\nDocker概念说明",
-    "slug": "docker概念196"
+    "slug": "docker概念196",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0197",
@@ -4134,7 +4350,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念197\n\nDocker概念说明",
-    "slug": "docker概念197"
+    "slug": "docker概念197",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0198",
@@ -4155,7 +4372,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念198\n\nDocker概念说明",
-    "slug": "docker概念198"
+    "slug": "docker概念198",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0199",
@@ -4176,7 +4394,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念199\n\nDocker概念说明",
-    "slug": "docker概念199"
+    "slug": "docker概念199",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0200",
@@ -4197,7 +4416,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念200\n\nDocker概念说明",
-    "slug": "docker概念200"
+    "slug": "docker概念200",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0201",
@@ -4218,7 +4438,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念201\n\nDocker概念说明",
-    "slug": "docker概念201"
+    "slug": "docker概念201",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0202",
@@ -4239,7 +4460,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念202\n\nDocker概念说明",
-    "slug": "docker概念202"
+    "slug": "docker概念202",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0203",
@@ -4260,7 +4482,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念203\n\nDocker概念说明",
-    "slug": "docker概念203"
+    "slug": "docker概念203",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0204",
@@ -4281,7 +4504,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念204\n\nDocker概念说明",
-    "slug": "docker概念204"
+    "slug": "docker概念204",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0205",
@@ -4302,7 +4526,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念205\n\nDocker概念说明",
-    "slug": "docker概念205"
+    "slug": "docker概念205",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0206",
@@ -4323,7 +4548,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念206\n\nDocker概念说明",
-    "slug": "docker概念206"
+    "slug": "docker概念206",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0207",
@@ -4344,7 +4570,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念207\n\nDocker概念说明",
-    "slug": "docker概念207"
+    "slug": "docker概念207",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0208",
@@ -4365,7 +4592,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念208\n\nDocker概念说明",
-    "slug": "docker概念208"
+    "slug": "docker概念208",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0209",
@@ -4386,7 +4614,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念209\n\nDocker概念说明",
-    "slug": "docker概念209"
+    "slug": "docker概念209",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0210",
@@ -4407,7 +4636,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念210\n\nDocker概念说明",
-    "slug": "docker概念210"
+    "slug": "docker概念210",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0211",
@@ -4428,7 +4658,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念211\n\nDocker概念说明",
-    "slug": "docker概念211"
+    "slug": "docker概念211",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0212",
@@ -4449,7 +4680,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念212\n\nDocker概念说明",
-    "slug": "docker概念212"
+    "slug": "docker概念212",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0213",
@@ -4470,7 +4702,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念213\n\nDocker概念说明",
-    "slug": "docker概念213"
+    "slug": "docker概念213",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0214",
@@ -4491,7 +4724,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念214\n\nDocker概念说明",
-    "slug": "docker概念214"
+    "slug": "docker概念214",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0215",
@@ -4512,7 +4746,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念215\n\nDocker概念说明",
-    "slug": "docker概念215"
+    "slug": "docker概念215",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0216",
@@ -4533,7 +4768,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念216\n\nDocker概念说明",
-    "slug": "docker概念216"
+    "slug": "docker概念216",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0217",
@@ -4554,7 +4790,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念217\n\nDocker概念说明",
-    "slug": "docker概念217"
+    "slug": "docker概念217",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0218",
@@ -4575,7 +4812,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念218\n\nDocker概念说明",
-    "slug": "docker概念218"
+    "slug": "docker概念218",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0219",
@@ -4596,7 +4834,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念219\n\nDocker概念说明",
-    "slug": "docker概念219"
+    "slug": "docker概念219",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0220",
@@ -4617,7 +4856,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念220\n\nDocker概念说明",
-    "slug": "docker概念220"
+    "slug": "docker概念220",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0221",
@@ -4638,7 +4878,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念221\n\nDocker概念说明",
-    "slug": "docker概念221"
+    "slug": "docker概念221",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0222",
@@ -4659,7 +4900,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念222\n\nDocker概念说明",
-    "slug": "docker概念222"
+    "slug": "docker概念222",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0223",
@@ -4680,7 +4922,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念223\n\nDocker概念说明",
-    "slug": "docker概念223"
+    "slug": "docker概念223",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0224",
@@ -4701,7 +4944,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念224\n\nDocker概念说明",
-    "slug": "docker概念224"
+    "slug": "docker概念224",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0225",
@@ -4722,7 +4966,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念225\n\nDocker概念说明",
-    "slug": "docker概念225"
+    "slug": "docker概念225",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0226",
@@ -4743,7 +4988,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念226\n\nDocker概念说明",
-    "slug": "docker概念226"
+    "slug": "docker概念226",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0227",
@@ -4764,7 +5010,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念227\n\nDocker概念说明",
-    "slug": "docker概念227"
+    "slug": "docker概念227",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0228",
@@ -4785,7 +5032,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念228\n\nDocker概念说明",
-    "slug": "docker概念228"
+    "slug": "docker概念228",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0229",
@@ -4806,7 +5054,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念229\n\nDocker概念说明",
-    "slug": "docker概念229"
+    "slug": "docker概念229",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0230",
@@ -4827,7 +5076,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念230\n\nDocker概念说明",
-    "slug": "docker概念230"
+    "slug": "docker概念230",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0231",
@@ -4848,7 +5098,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念231\n\nDocker概念说明",
-    "slug": "docker概念231"
+    "slug": "docker概念231",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0232",
@@ -4869,7 +5120,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念232\n\nDocker概念说明",
-    "slug": "docker概念232"
+    "slug": "docker概念232",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0233",
@@ -4890,7 +5142,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念233\n\nDocker概念说明",
-    "slug": "docker概念233"
+    "slug": "docker概念233",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0234",
@@ -4911,7 +5164,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念234\n\nDocker概念说明",
-    "slug": "docker概念234"
+    "slug": "docker概念234",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0235",
@@ -4932,7 +5186,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念235\n\nDocker概念说明",
-    "slug": "docker概念235"
+    "slug": "docker概念235",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0236",
@@ -4953,7 +5208,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念236\n\nDocker概念说明",
-    "slug": "docker概念236"
+    "slug": "docker概念236",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0237",
@@ -4974,7 +5230,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念237\n\nDocker概念说明",
-    "slug": "docker概念237"
+    "slug": "docker概念237",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0238",
@@ -4995,7 +5252,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念238\n\nDocker概念说明",
-    "slug": "docker概念238"
+    "slug": "docker概念238",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0239",
@@ -5016,7 +5274,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念239\n\nDocker概念说明",
-    "slug": "docker概念239"
+    "slug": "docker概念239",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0240",
@@ -5037,7 +5296,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念240\n\nDocker概念说明",
-    "slug": "docker概念240"
+    "slug": "docker概念240",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0241",
@@ -5058,7 +5318,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念241\n\nDocker概念说明",
-    "slug": "docker概念241"
+    "slug": "docker概念241",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0242",
@@ -5079,7 +5340,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念242\n\nDocker概念说明",
-    "slug": "docker概念242"
+    "slug": "docker概念242",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0243",
@@ -5100,7 +5362,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念243\n\nDocker概念说明",
-    "slug": "docker概念243"
+    "slug": "docker概念243",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0244",
@@ -5121,7 +5384,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念244\n\nDocker概念说明",
-    "slug": "docker概念244"
+    "slug": "docker概念244",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0245",
@@ -5142,7 +5406,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念245\n\nDocker概念说明",
-    "slug": "docker概念245"
+    "slug": "docker概念245",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0246",
@@ -5163,7 +5428,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念246\n\nDocker概念说明",
-    "slug": "docker概念246"
+    "slug": "docker概念246",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0247",
@@ -5184,7 +5450,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念247\n\nDocker概念说明",
-    "slug": "docker概念247"
+    "slug": "docker概念247",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0248",
@@ -5205,7 +5472,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念248\n\nDocker概念说明",
-    "slug": "docker概念248"
+    "slug": "docker概念248",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0249",
@@ -5226,7 +5494,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念249\n\nDocker概念说明",
-    "slug": "docker概念249"
+    "slug": "docker概念249",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0250",
@@ -5247,7 +5516,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念250\n\nDocker概念说明",
-    "slug": "docker概念250"
+    "slug": "docker概念250",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0251",
@@ -5268,7 +5538,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念251\n\nDocker概念说明",
-    "slug": "docker概念251"
+    "slug": "docker概念251",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0252",
@@ -5289,7 +5560,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念252\n\nDocker概念说明",
-    "slug": "docker概念252"
+    "slug": "docker概念252",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0253",
@@ -5310,7 +5582,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念253\n\nDocker概念说明",
-    "slug": "docker概念253"
+    "slug": "docker概念253",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0254",
@@ -5331,7 +5604,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念254\n\nDocker概念说明",
-    "slug": "docker概念254"
+    "slug": "docker概念254",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0255",
@@ -5352,7 +5626,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念255\n\nDocker概念说明",
-    "slug": "docker概念255"
+    "slug": "docker概念255",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0256",
@@ -5373,7 +5648,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念256\n\nDocker概念说明",
-    "slug": "docker概念256"
+    "slug": "docker概念256",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0257",
@@ -5394,7 +5670,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念257\n\nDocker概念说明",
-    "slug": "docker概念257"
+    "slug": "docker概念257",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0258",
@@ -5415,7 +5692,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念258\n\nDocker概念说明",
-    "slug": "docker概念258"
+    "slug": "docker概念258",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0259",
@@ -5436,7 +5714,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念259\n\nDocker概念说明",
-    "slug": "docker概念259"
+    "slug": "docker概念259",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0260",
@@ -5457,7 +5736,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念260\n\nDocker概念说明",
-    "slug": "docker概念260"
+    "slug": "docker概念260",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0261",
@@ -5478,7 +5758,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念261\n\nDocker概念说明",
-    "slug": "docker概念261"
+    "slug": "docker概念261",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0262",
@@ -5499,7 +5780,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念262\n\nDocker概念说明",
-    "slug": "docker概念262"
+    "slug": "docker概念262",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0263",
@@ -5520,7 +5802,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念263\n\nDocker概念说明",
-    "slug": "docker概念263"
+    "slug": "docker概念263",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0264",
@@ -5541,7 +5824,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念264\n\nDocker概念说明",
-    "slug": "docker概念264"
+    "slug": "docker概念264",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0265",
@@ -5562,7 +5846,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念265\n\nDocker概念说明",
-    "slug": "docker概念265"
+    "slug": "docker概念265",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0266",
@@ -5583,7 +5868,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念266\n\nDocker概念说明",
-    "slug": "docker概念266"
+    "slug": "docker概念266",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0267",
@@ -5604,7 +5890,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念267\n\nDocker概念说明",
-    "slug": "docker概念267"
+    "slug": "docker概念267",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0268",
@@ -5625,7 +5912,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念268\n\nDocker概念说明",
-    "slug": "docker概念268"
+    "slug": "docker概念268",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0269",
@@ -5646,7 +5934,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念269\n\nDocker概念说明",
-    "slug": "docker概念269"
+    "slug": "docker概念269",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0270",
@@ -5667,7 +5956,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念270\n\nDocker概念说明",
-    "slug": "docker概念270"
+    "slug": "docker概念270",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0271",
@@ -5688,7 +5978,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念271\n\nDocker概念说明",
-    "slug": "docker概念271"
+    "slug": "docker概念271",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0272",
@@ -5709,7 +6000,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念272\n\nDocker概念说明",
-    "slug": "docker概念272"
+    "slug": "docker概念272",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0273",
@@ -5730,7 +6022,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念273\n\nDocker概念说明",
-    "slug": "docker概念273"
+    "slug": "docker概念273",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0274",
@@ -5751,7 +6044,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念274\n\nDocker概念说明",
-    "slug": "docker概念274"
+    "slug": "docker概念274",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0275",
@@ -5772,7 +6066,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念275\n\nDocker概念说明",
-    "slug": "docker概念275"
+    "slug": "docker概念275",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0276",
@@ -5793,7 +6088,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念276\n\nDocker概念说明",
-    "slug": "docker概念276"
+    "slug": "docker概念276",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0277",
@@ -5814,7 +6110,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念277\n\nDocker概念说明",
-    "slug": "docker概念277"
+    "slug": "docker概念277",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0278",
@@ -5835,7 +6132,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念278\n\nDocker概念说明",
-    "slug": "docker概念278"
+    "slug": "docker概念278",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0279",
@@ -5856,7 +6154,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念279\n\nDocker概念说明",
-    "slug": "docker概念279"
+    "slug": "docker概念279",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0280",
@@ -5877,7 +6176,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念280\n\nDocker概念说明",
-    "slug": "docker概念280"
+    "slug": "docker概念280",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0281",
@@ -5898,7 +6198,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念281\n\nDocker概念说明",
-    "slug": "docker概念281"
+    "slug": "docker概念281",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0282",
@@ -5919,7 +6220,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念282\n\nDocker概念说明",
-    "slug": "docker概念282"
+    "slug": "docker概念282",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0283",
@@ -5940,7 +6242,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念283\n\nDocker概念说明",
-    "slug": "docker概念283"
+    "slug": "docker概念283",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0284",
@@ -5961,7 +6264,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念284\n\nDocker概念说明",
-    "slug": "docker概念284"
+    "slug": "docker概念284",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0285",
@@ -5982,7 +6286,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念285\n\nDocker概念说明",
-    "slug": "docker概念285"
+    "slug": "docker概念285",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0286",
@@ -6003,7 +6308,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念286\n\nDocker概念说明",
-    "slug": "docker概念286"
+    "slug": "docker概念286",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0287",
@@ -6024,7 +6330,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念287\n\nDocker概念说明",
-    "slug": "docker概念287"
+    "slug": "docker概念287",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0288",
@@ -6045,7 +6352,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念288\n\nDocker概念说明",
-    "slug": "docker概念288"
+    "slug": "docker概念288",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0289",
@@ -6066,7 +6374,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念289\n\nDocker概念说明",
-    "slug": "docker概念289"
+    "slug": "docker概念289",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0290",
@@ -6087,7 +6396,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念290\n\nDocker概念说明",
-    "slug": "docker概念290"
+    "slug": "docker概念290",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0291",
@@ -6108,7 +6418,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念291\n\nDocker概念说明",
-    "slug": "docker概念291"
+    "slug": "docker概念291",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0292",
@@ -6129,7 +6440,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念292\n\nDocker概念说明",
-    "slug": "docker概念292"
+    "slug": "docker概念292",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0293",
@@ -6150,7 +6462,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念293\n\nDocker概念说明",
-    "slug": "docker概念293"
+    "slug": "docker概念293",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0294",
@@ -6171,7 +6484,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念294\n\nDocker概念说明",
-    "slug": "docker概念294"
+    "slug": "docker概念294",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0295",
@@ -6192,7 +6506,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念295\n\nDocker概念说明",
-    "slug": "docker概念295"
+    "slug": "docker概念295",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0296",
@@ -6213,7 +6528,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念296\n\nDocker概念说明",
-    "slug": "docker概念296"
+    "slug": "docker概念296",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0297",
@@ -6234,7 +6550,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念297\n\nDocker概念说明",
-    "slug": "docker概念297"
+    "slug": "docker概念297",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0298",
@@ -6255,7 +6572,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念298\n\nDocker概念说明",
-    "slug": "docker概念298"
+    "slug": "docker概念298",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0299",
@@ -6276,7 +6594,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念299\n\nDocker概念说明",
-    "slug": "docker概念299"
+    "slug": "docker概念299",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0300",
@@ -6297,7 +6616,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念300\n\nDocker概念说明",
-    "slug": "docker概念300"
+    "slug": "docker概念300",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0301",
@@ -6318,7 +6638,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念301\n\nDocker概念说明",
-    "slug": "docker概念301"
+    "slug": "docker概念301",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0302",
@@ -6339,7 +6660,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念302\n\nDocker概念说明",
-    "slug": "docker概念302"
+    "slug": "docker概念302",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0303",
@@ -6360,7 +6682,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念303\n\nDocker概念说明",
-    "slug": "docker概念303"
+    "slug": "docker概念303",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0304",
@@ -6381,7 +6704,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念304\n\nDocker概念说明",
-    "slug": "docker概念304"
+    "slug": "docker概念304",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0305",
@@ -6402,7 +6726,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念305\n\nDocker概念说明",
-    "slug": "docker概念305"
+    "slug": "docker概念305",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0306",
@@ -6423,7 +6748,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念306\n\nDocker概念说明",
-    "slug": "docker概念306"
+    "slug": "docker概念306",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0307",
@@ -6444,7 +6770,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念307\n\nDocker概念说明",
-    "slug": "docker概念307"
+    "slug": "docker概念307",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0308",
@@ -6465,7 +6792,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念308\n\nDocker概念说明",
-    "slug": "docker概念308"
+    "slug": "docker概念308",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0309",
@@ -6486,7 +6814,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念309\n\nDocker概念说明",
-    "slug": "docker概念309"
+    "slug": "docker概念309",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0310",
@@ -6507,7 +6836,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念310\n\nDocker概念说明",
-    "slug": "docker概念310"
+    "slug": "docker概念310",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0311",
@@ -6528,7 +6858,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念311\n\nDocker概念说明",
-    "slug": "docker概念311"
+    "slug": "docker概念311",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0312",
@@ -6549,7 +6880,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念312\n\nDocker概念说明",
-    "slug": "docker概念312"
+    "slug": "docker概念312",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0313",
@@ -6570,7 +6902,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念313\n\nDocker概念说明",
-    "slug": "docker概念313"
+    "slug": "docker概念313",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0314",
@@ -6591,7 +6924,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念314\n\nDocker概念说明",
-    "slug": "docker概念314"
+    "slug": "docker概念314",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0315",
@@ -6612,7 +6946,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念315\n\nDocker概念说明",
-    "slug": "docker概念315"
+    "slug": "docker概念315",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0316",
@@ -6633,7 +6968,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念316\n\nDocker概念说明",
-    "slug": "docker概念316"
+    "slug": "docker概念316",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0317",
@@ -6654,7 +6990,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念317\n\nDocker概念说明",
-    "slug": "docker概念317"
+    "slug": "docker概念317",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0318",
@@ -6675,7 +7012,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念318\n\nDocker概念说明",
-    "slug": "docker概念318"
+    "slug": "docker概念318",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0319",
@@ -6696,7 +7034,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念319\n\nDocker概念说明",
-    "slug": "docker概念319"
+    "slug": "docker概念319",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0320",
@@ -6717,7 +7056,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念320\n\nDocker概念说明",
-    "slug": "docker概念320"
+    "slug": "docker概念320",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0321",
@@ -6738,7 +7078,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念321\n\nDocker概念说明",
-    "slug": "docker概念321"
+    "slug": "docker概念321",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0322",
@@ -6759,7 +7100,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念322\n\nDocker概念说明",
-    "slug": "docker概念322"
+    "slug": "docker概念322",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0323",
@@ -6780,7 +7122,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念323\n\nDocker概念说明",
-    "slug": "docker概念323"
+    "slug": "docker概念323",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0324",
@@ -6801,7 +7144,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念324\n\nDocker概念说明",
-    "slug": "docker概念324"
+    "slug": "docker概念324",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0325",
@@ -6822,7 +7166,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念325\n\nDocker概念说明",
-    "slug": "docker概念325"
+    "slug": "docker概念325",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0326",
@@ -6843,7 +7188,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念326\n\nDocker概念说明",
-    "slug": "docker概念326"
+    "slug": "docker概念326",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0327",
@@ -6864,7 +7210,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念327\n\nDocker概念说明",
-    "slug": "docker概念327"
+    "slug": "docker概念327",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0328",
@@ -6885,7 +7232,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念328\n\nDocker概念说明",
-    "slug": "docker概念328"
+    "slug": "docker概念328",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0329",
@@ -6906,7 +7254,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念329\n\nDocker概念说明",
-    "slug": "docker概念329"
+    "slug": "docker概念329",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0330",
@@ -6927,7 +7276,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念330\n\nDocker概念说明",
-    "slug": "docker概念330"
+    "slug": "docker概念330",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0331",
@@ -6948,7 +7298,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念331\n\nDocker概念说明",
-    "slug": "docker概念331"
+    "slug": "docker概念331",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0332",
@@ -6969,7 +7320,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念332\n\nDocker概念说明",
-    "slug": "docker概念332"
+    "slug": "docker概念332",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0333",
@@ -6990,7 +7342,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念333\n\nDocker概念说明",
-    "slug": "docker概念333"
+    "slug": "docker概念333",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0334",
@@ -7011,7 +7364,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念334\n\nDocker概念说明",
-    "slug": "docker概念334"
+    "slug": "docker概念334",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0335",
@@ -7032,7 +7386,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念335\n\nDocker概念说明",
-    "slug": "docker概念335"
+    "slug": "docker概念335",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0336",
@@ -7053,7 +7408,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念336\n\nDocker概念说明",
-    "slug": "docker概念336"
+    "slug": "docker概念336",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0337",
@@ -7074,7 +7430,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念337\n\nDocker概念说明",
-    "slug": "docker概念337"
+    "slug": "docker概念337",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0338",
@@ -7095,7 +7452,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念338\n\nDocker概念说明",
-    "slug": "docker概念338"
+    "slug": "docker概念338",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0339",
@@ -7116,7 +7474,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念339\n\nDocker概念说明",
-    "slug": "docker概念339"
+    "slug": "docker概念339",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0340",
@@ -7137,7 +7496,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念340\n\nDocker概念说明",
-    "slug": "docker概念340"
+    "slug": "docker概念340",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0341",
@@ -7158,7 +7518,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念341\n\nDocker概念说明",
-    "slug": "docker概念341"
+    "slug": "docker概念341",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0342",
@@ -7179,7 +7540,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念342\n\nDocker概念说明",
-    "slug": "docker概念342"
+    "slug": "docker概念342",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0343",
@@ -7200,7 +7562,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念343\n\nDocker概念说明",
-    "slug": "docker概念343"
+    "slug": "docker概念343",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0344",
@@ -7221,7 +7584,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念344\n\nDocker概念说明",
-    "slug": "docker概念344"
+    "slug": "docker概念344",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0345",
@@ -7242,7 +7606,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念345\n\nDocker概念说明",
-    "slug": "docker概念345"
+    "slug": "docker概念345",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0346",
@@ -7263,7 +7628,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念346\n\nDocker概念说明",
-    "slug": "docker概念346"
+    "slug": "docker概念346",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0347",
@@ -7284,7 +7650,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念347\n\nDocker概念说明",
-    "slug": "docker概念347"
+    "slug": "docker概念347",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0348",
@@ -7305,7 +7672,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念348\n\nDocker概念说明",
-    "slug": "docker概念348"
+    "slug": "docker概念348",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0349",
@@ -7326,7 +7694,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念349\n\nDocker概念说明",
-    "slug": "docker概念349"
+    "slug": "docker概念349",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0350",
@@ -7347,7 +7716,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念350\n\nDocker概念说明",
-    "slug": "docker概念350"
+    "slug": "docker概念350",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0351",
@@ -7368,7 +7738,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念351\n\nDocker概念说明",
-    "slug": "docker概念351"
+    "slug": "docker概念351",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0352",
@@ -7389,7 +7760,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念352\n\nDocker概念说明",
-    "slug": "docker概念352"
+    "slug": "docker概念352",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0353",
@@ -7410,7 +7782,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念353\n\nDocker概念说明",
-    "slug": "docker概念353"
+    "slug": "docker概念353",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0354",
@@ -7431,7 +7804,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念354\n\nDocker概念说明",
-    "slug": "docker概念354"
+    "slug": "docker概念354",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0355",
@@ -7452,7 +7826,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念355\n\nDocker概念说明",
-    "slug": "docker概念355"
+    "slug": "docker概念355",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0356",
@@ -7473,7 +7848,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念356\n\nDocker概念说明",
-    "slug": "docker概念356"
+    "slug": "docker概念356",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0357",
@@ -7494,7 +7870,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念357\n\nDocker概念说明",
-    "slug": "docker概念357"
+    "slug": "docker概念357",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0358",
@@ -7515,7 +7892,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念358\n\nDocker概念说明",
-    "slug": "docker概念358"
+    "slug": "docker概念358",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0359",
@@ -7536,7 +7914,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念359\n\nDocker概念说明",
-    "slug": "docker概念359"
+    "slug": "docker概念359",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0360",
@@ -7557,7 +7936,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念360\n\nDocker概念说明",
-    "slug": "docker概念360"
+    "slug": "docker概念360",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0361",
@@ -7578,7 +7958,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念361\n\nDocker概念说明",
-    "slug": "docker概念361"
+    "slug": "docker概念361",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0362",
@@ -7599,7 +7980,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念362\n\nDocker概念说明",
-    "slug": "docker概念362"
+    "slug": "docker概念362",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0363",
@@ -7620,7 +8002,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念363\n\nDocker概念说明",
-    "slug": "docker概念363"
+    "slug": "docker概念363",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0364",
@@ -7641,7 +8024,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念364\n\nDocker概念说明",
-    "slug": "docker概念364"
+    "slug": "docker概念364",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0365",
@@ -7662,7 +8046,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念365\n\nDocker概念说明",
-    "slug": "docker概念365"
+    "slug": "docker概念365",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0366",
@@ -7683,7 +8068,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念366\n\nDocker概念说明",
-    "slug": "docker概念366"
+    "slug": "docker概念366",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0367",
@@ -7704,7 +8090,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念367\n\nDocker概念说明",
-    "slug": "docker概念367"
+    "slug": "docker概念367",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0368",
@@ -7725,7 +8112,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念368\n\nDocker概念说明",
-    "slug": "docker概念368"
+    "slug": "docker概念368",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0369",
@@ -7746,7 +8134,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念369\n\nDocker概念说明",
-    "slug": "docker概念369"
+    "slug": "docker概念369",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0370",
@@ -7767,7 +8156,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念370\n\nDocker概念说明",
-    "slug": "docker概念370"
+    "slug": "docker概念370",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0371",
@@ -7788,7 +8178,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念371\n\nDocker概念说明",
-    "slug": "docker概念371"
+    "slug": "docker概念371",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0372",
@@ -7809,7 +8200,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念372\n\nDocker概念说明",
-    "slug": "docker概念372"
+    "slug": "docker概念372",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0373",
@@ -7830,7 +8222,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念373\n\nDocker概念说明",
-    "slug": "docker概念373"
+    "slug": "docker概念373",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0374",
@@ -7851,7 +8244,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念374\n\nDocker概念说明",
-    "slug": "docker概念374"
+    "slug": "docker概念374",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0375",
@@ -7872,7 +8266,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念375\n\nDocker概念说明",
-    "slug": "docker概念375"
+    "slug": "docker概念375",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0376",
@@ -7893,7 +8288,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念376\n\nDocker概念说明",
-    "slug": "docker概念376"
+    "slug": "docker概念376",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0377",
@@ -7914,7 +8310,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念377\n\nDocker概念说明",
-    "slug": "docker概念377"
+    "slug": "docker概念377",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0378",
@@ -7935,7 +8332,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念378\n\nDocker概念说明",
-    "slug": "docker概念378"
+    "slug": "docker概念378",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0379",
@@ -7956,7 +8354,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念379\n\nDocker概念说明",
-    "slug": "docker概念379"
+    "slug": "docker概念379",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0380",
@@ -7977,7 +8376,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念380\n\nDocker概念说明",
-    "slug": "docker概念380"
+    "slug": "docker概念380",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0381",
@@ -7998,7 +8398,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念381\n\nDocker概念说明",
-    "slug": "docker概念381"
+    "slug": "docker概念381",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0382",
@@ -8019,7 +8420,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念382\n\nDocker概念说明",
-    "slug": "docker概念382"
+    "slug": "docker概念382",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0383",
@@ -8040,7 +8442,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念383\n\nDocker概念说明",
-    "slug": "docker概念383"
+    "slug": "docker概念383",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0384",
@@ -8061,7 +8464,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念384\n\nDocker概念说明",
-    "slug": "docker概念384"
+    "slug": "docker概念384",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0385",
@@ -8082,7 +8486,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念385\n\nDocker概念说明",
-    "slug": "docker概念385"
+    "slug": "docker概念385",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0386",
@@ -8103,7 +8508,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念386\n\nDocker概念说明",
-    "slug": "docker概念386"
+    "slug": "docker概念386",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0387",
@@ -8124,7 +8530,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念387\n\nDocker概念说明",
-    "slug": "docker概念387"
+    "slug": "docker概念387",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0388",
@@ -8145,7 +8552,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念388\n\nDocker概念说明",
-    "slug": "docker概念388"
+    "slug": "docker概念388",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0389",
@@ -8166,7 +8574,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念389\n\nDocker概念说明",
-    "slug": "docker概念389"
+    "slug": "docker概念389",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0390",
@@ -8187,7 +8596,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念390\n\nDocker概念说明",
-    "slug": "docker概念390"
+    "slug": "docker概念390",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0391",
@@ -8208,7 +8618,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念391\n\nDocker概念说明",
-    "slug": "docker概念391"
+    "slug": "docker概念391",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0392",
@@ -8229,7 +8640,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念392\n\nDocker概念说明",
-    "slug": "docker概念392"
+    "slug": "docker概念392",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0393",
@@ -8250,7 +8662,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念393\n\nDocker概念说明",
-    "slug": "docker概念393"
+    "slug": "docker概念393",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0394",
@@ -8271,7 +8684,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念394\n\nDocker概念说明",
-    "slug": "docker概念394"
+    "slug": "docker概念394",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0395",
@@ -8292,7 +8706,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念395\n\nDocker概念说明",
-    "slug": "docker概念395"
+    "slug": "docker概念395",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0396",
@@ -8313,7 +8728,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念396\n\nDocker概念说明",
-    "slug": "docker概念396"
+    "slug": "docker概念396",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0397",
@@ -8334,7 +8750,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念397\n\nDocker概念说明",
-    "slug": "docker概念397"
+    "slug": "docker概念397",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0398",
@@ -8355,7 +8772,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念398\n\nDocker概念说明",
-    "slug": "docker概念398"
+    "slug": "docker概念398",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0399",
@@ -8376,7 +8794,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念399\n\nDocker概念说明",
-    "slug": "docker概念399"
+    "slug": "docker概念399",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0400",
@@ -8397,7 +8816,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念400\n\nDocker概念说明",
-    "slug": "docker概念400"
+    "slug": "docker概念400",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0401",
@@ -8418,7 +8838,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念401\n\nDocker概念说明",
-    "slug": "docker概念401"
+    "slug": "docker概念401",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0402",
@@ -8439,7 +8860,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念402\n\nDocker概念说明",
-    "slug": "docker概念402"
+    "slug": "docker概念402",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0403",
@@ -8460,7 +8882,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念403\n\nDocker概念说明",
-    "slug": "docker概念403"
+    "slug": "docker概念403",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0404",
@@ -8481,7 +8904,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念404\n\nDocker概念说明",
-    "slug": "docker概念404"
+    "slug": "docker概念404",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0405",
@@ -8502,7 +8926,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念405\n\nDocker概念说明",
-    "slug": "docker概念405"
+    "slug": "docker概念405",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0406",
@@ -8523,7 +8948,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念406\n\nDocker概念说明",
-    "slug": "docker概念406"
+    "slug": "docker概念406",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0407",
@@ -8544,7 +8970,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念407\n\nDocker概念说明",
-    "slug": "docker概念407"
+    "slug": "docker概念407",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0408",
@@ -8565,7 +8992,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念408\n\nDocker概念说明",
-    "slug": "docker概念408"
+    "slug": "docker概念408",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0409",
@@ -8586,7 +9014,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念409\n\nDocker概念说明",
-    "slug": "docker概念409"
+    "slug": "docker概念409",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0410",
@@ -8607,7 +9036,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念410\n\nDocker概念说明",
-    "slug": "docker概念410"
+    "slug": "docker概念410",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0411",
@@ -8628,7 +9058,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念411\n\nDocker概念说明",
-    "slug": "docker概念411"
+    "slug": "docker概念411",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0412",
@@ -8649,7 +9080,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念412\n\nDocker概念说明",
-    "slug": "docker概念412"
+    "slug": "docker概念412",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0413",
@@ -8670,7 +9102,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念413\n\nDocker概念说明",
-    "slug": "docker概念413"
+    "slug": "docker概念413",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0414",
@@ -8691,7 +9124,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念414\n\nDocker概念说明",
-    "slug": "docker概念414"
+    "slug": "docker概念414",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0415",
@@ -8712,7 +9146,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念415\n\nDocker概念说明",
-    "slug": "docker概念415"
+    "slug": "docker概念415",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0416",
@@ -8733,7 +9168,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念416\n\nDocker概念说明",
-    "slug": "docker概念416"
+    "slug": "docker概念416",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0417",
@@ -8754,7 +9190,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念417\n\nDocker概念说明",
-    "slug": "docker概念417"
+    "slug": "docker概念417",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0418",
@@ -8775,7 +9212,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念418\n\nDocker概念说明",
-    "slug": "docker概念418"
+    "slug": "docker概念418",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0419",
@@ -8796,7 +9234,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念419\n\nDocker概念说明",
-    "slug": "docker概念419"
+    "slug": "docker概念419",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0420",
@@ -8817,7 +9256,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念420\n\nDocker概念说明",
-    "slug": "docker概念420"
+    "slug": "docker概念420",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0421",
@@ -8838,7 +9278,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念421\n\nDocker概念说明",
-    "slug": "docker概念421"
+    "slug": "docker概念421",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0422",
@@ -8859,7 +9300,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念422\n\nDocker概念说明",
-    "slug": "docker概念422"
+    "slug": "docker概念422",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0423",
@@ -8880,7 +9322,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念423\n\nDocker概念说明",
-    "slug": "docker概念423"
+    "slug": "docker概念423",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0424",
@@ -8901,7 +9344,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念424\n\nDocker概念说明",
-    "slug": "docker概念424"
+    "slug": "docker概念424",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0425",
@@ -8922,7 +9366,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念425\n\nDocker概念说明",
-    "slug": "docker概念425"
+    "slug": "docker概念425",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0426",
@@ -8943,7 +9388,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念426\n\nDocker概念说明",
-    "slug": "docker概念426"
+    "slug": "docker概念426",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0427",
@@ -8964,7 +9410,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念427\n\nDocker概念说明",
-    "slug": "docker概念427"
+    "slug": "docker概念427",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0428",
@@ -8985,7 +9432,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念428\n\nDocker概念说明",
-    "slug": "docker概念428"
+    "slug": "docker概念428",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0429",
@@ -9006,7 +9454,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念429\n\nDocker概念说明",
-    "slug": "docker概念429"
+    "slug": "docker概念429",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0430",
@@ -9027,7 +9476,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念430\n\nDocker概念说明",
-    "slug": "docker概念430"
+    "slug": "docker概念430",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0431",
@@ -9048,7 +9498,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念431\n\nDocker概念说明",
-    "slug": "docker概念431"
+    "slug": "docker概念431",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0432",
@@ -9069,7 +9520,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念432\n\nDocker概念说明",
-    "slug": "docker概念432"
+    "slug": "docker概念432",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0433",
@@ -9090,7 +9542,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念433\n\nDocker概念说明",
-    "slug": "docker概念433"
+    "slug": "docker概念433",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0434",
@@ -9111,7 +9564,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念434\n\nDocker概念说明",
-    "slug": "docker概念434"
+    "slug": "docker概念434",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0435",
@@ -9132,7 +9586,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念435\n\nDocker概念说明",
-    "slug": "docker概念435"
+    "slug": "docker概念435",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0436",
@@ -9153,7 +9608,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念436\n\nDocker概念说明",
-    "slug": "docker概念436"
+    "slug": "docker概念436",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0437",
@@ -9174,7 +9630,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念437\n\nDocker概念说明",
-    "slug": "docker概念437"
+    "slug": "docker概念437",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0438",
@@ -9195,7 +9652,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念438\n\nDocker概念说明",
-    "slug": "docker概念438"
+    "slug": "docker概念438",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0439",
@@ -9216,7 +9674,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念439\n\nDocker概念说明",
-    "slug": "docker概念439"
+    "slug": "docker概念439",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0440",
@@ -9237,7 +9696,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念440\n\nDocker概念说明",
-    "slug": "docker概念440"
+    "slug": "docker概念440",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0441",
@@ -9258,7 +9718,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念441\n\nDocker概念说明",
-    "slug": "docker概念441"
+    "slug": "docker概念441",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0442",
@@ -9279,7 +9740,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念442\n\nDocker概念说明",
-    "slug": "docker概念442"
+    "slug": "docker概念442",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0443",
@@ -9300,7 +9762,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念443\n\nDocker概念说明",
-    "slug": "docker概念443"
+    "slug": "docker概念443",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0444",
@@ -9321,7 +9784,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念444\n\nDocker概念说明",
-    "slug": "docker概念444"
+    "slug": "docker概念444",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0445",
@@ -9342,7 +9806,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念445\n\nDocker概念说明",
-    "slug": "docker概念445"
+    "slug": "docker概念445",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0446",
@@ -9363,7 +9828,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念446\n\nDocker概念说明",
-    "slug": "docker概念446"
+    "slug": "docker概念446",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0447",
@@ -9384,7 +9850,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念447\n\nDocker概念说明",
-    "slug": "docker概念447"
+    "slug": "docker概念447",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0448",
@@ -9405,7 +9872,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念448\n\nDocker概念说明",
-    "slug": "docker概念448"
+    "slug": "docker概念448",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0449",
@@ -9426,7 +9894,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念449\n\nDocker概念说明",
-    "slug": "docker概念449"
+    "slug": "docker概念449",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0450",
@@ -9447,7 +9916,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念450\n\nDocker概念说明",
-    "slug": "docker概念450"
+    "slug": "docker概念450",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0451",
@@ -9468,7 +9938,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念451\n\nDocker概念说明",
-    "slug": "docker概念451"
+    "slug": "docker概念451",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0452",
@@ -9489,7 +9960,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念452\n\nDocker概念说明",
-    "slug": "docker概念452"
+    "slug": "docker概念452",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0453",
@@ -9510,7 +9982,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念453\n\nDocker概念说明",
-    "slug": "docker概念453"
+    "slug": "docker概念453",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0454",
@@ -9531,7 +10004,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念454\n\nDocker概念说明",
-    "slug": "docker概念454"
+    "slug": "docker概念454",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0455",
@@ -9552,7 +10026,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念455\n\nDocker概念说明",
-    "slug": "docker概念455"
+    "slug": "docker概念455",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0456",
@@ -9573,7 +10048,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念456\n\nDocker概念说明",
-    "slug": "docker概念456"
+    "slug": "docker概念456",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0457",
@@ -9594,7 +10070,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念457\n\nDocker概念说明",
-    "slug": "docker概念457"
+    "slug": "docker概念457",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0458",
@@ -9615,7 +10092,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念458\n\nDocker概念说明",
-    "slug": "docker概念458"
+    "slug": "docker概念458",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0459",
@@ -9636,7 +10114,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念459\n\nDocker概念说明",
-    "slug": "docker概念459"
+    "slug": "docker概念459",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0460",
@@ -9657,7 +10136,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念460\n\nDocker概念说明",
-    "slug": "docker概念460"
+    "slug": "docker概念460",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0461",
@@ -9678,7 +10158,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念461\n\nDocker概念说明",
-    "slug": "docker概念461"
+    "slug": "docker概念461",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0462",
@@ -9699,7 +10180,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念462\n\nDocker概念说明",
-    "slug": "docker概念462"
+    "slug": "docker概念462",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0463",
@@ -9720,7 +10202,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念463\n\nDocker概念说明",
-    "slug": "docker概念463"
+    "slug": "docker概念463",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0464",
@@ -9741,7 +10224,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念464\n\nDocker概念说明",
-    "slug": "docker概念464"
+    "slug": "docker概念464",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0465",
@@ -9762,7 +10246,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念465\n\nDocker概念说明",
-    "slug": "docker概念465"
+    "slug": "docker概念465",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0466",
@@ -9783,7 +10268,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念466\n\nDocker概念说明",
-    "slug": "docker概念466"
+    "slug": "docker概念466",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0467",
@@ -9804,7 +10290,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念467\n\nDocker概念说明",
-    "slug": "docker概念467"
+    "slug": "docker概念467",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0468",
@@ -9825,7 +10312,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念468\n\nDocker概念说明",
-    "slug": "docker概念468"
+    "slug": "docker概念468",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0469",
@@ -9846,7 +10334,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念469\n\nDocker概念说明",
-    "slug": "docker概念469"
+    "slug": "docker概念469",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0470",
@@ -9867,7 +10356,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念470\n\nDocker概念说明",
-    "slug": "docker概念470"
+    "slug": "docker概念470",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0471",
@@ -9888,7 +10378,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念471\n\nDocker概念说明",
-    "slug": "docker概念471"
+    "slug": "docker概念471",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0472",
@@ -9909,7 +10400,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念472\n\nDocker概念说明",
-    "slug": "docker概念472"
+    "slug": "docker概念472",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0473",
@@ -9930,7 +10422,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念473\n\nDocker概念说明",
-    "slug": "docker概念473"
+    "slug": "docker概念473",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0474",
@@ -9951,7 +10444,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念474\n\nDocker概念说明",
-    "slug": "docker概念474"
+    "slug": "docker概念474",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0475",
@@ -9972,7 +10466,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念475\n\nDocker概念说明",
-    "slug": "docker概念475"
+    "slug": "docker概念475",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0476",
@@ -9993,7 +10488,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念476\n\nDocker概念说明",
-    "slug": "docker概念476"
+    "slug": "docker概念476",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0477",
@@ -10014,7 +10510,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念477\n\nDocker概念说明",
-    "slug": "docker概念477"
+    "slug": "docker概念477",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0478",
@@ -10035,7 +10532,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念478\n\nDocker概念说明",
-    "slug": "docker概念478"
+    "slug": "docker概念478",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0479",
@@ -10056,7 +10554,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念479\n\nDocker概念说明",
-    "slug": "docker概念479"
+    "slug": "docker概念479",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0480",
@@ -10077,7 +10576,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念480\n\nDocker概念说明",
-    "slug": "docker概念480"
+    "slug": "docker概念480",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0481",
@@ -10098,7 +10598,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念481\n\nDocker概念说明",
-    "slug": "docker概念481"
+    "slug": "docker概念481",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0482",
@@ -10119,7 +10620,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念482\n\nDocker概念说明",
-    "slug": "docker概念482"
+    "slug": "docker概念482",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0483",
@@ -10140,7 +10642,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念483\n\nDocker概念说明",
-    "slug": "docker概念483"
+    "slug": "docker概念483",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0484",
@@ -10161,7 +10664,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念484\n\nDocker概念说明",
-    "slug": "docker概念484"
+    "slug": "docker概念484",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0485",
@@ -10182,7 +10686,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念485\n\nDocker概念说明",
-    "slug": "docker概念485"
+    "slug": "docker概念485",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0486",
@@ -10203,7 +10708,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念486\n\nDocker概念说明",
-    "slug": "docker概念486"
+    "slug": "docker概念486",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0487",
@@ -10224,7 +10730,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念487\n\nDocker概念说明",
-    "slug": "docker概念487"
+    "slug": "docker概念487",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0488",
@@ -10245,7 +10752,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念488\n\nDocker概念说明",
-    "slug": "docker概念488"
+    "slug": "docker概念488",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0489",
@@ -10266,7 +10774,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念489\n\nDocker概念说明",
-    "slug": "docker概念489"
+    "slug": "docker概念489",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0490",
@@ -10287,7 +10796,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念490\n\nDocker概念说明",
-    "slug": "docker概念490"
+    "slug": "docker概念490",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0491",
@@ -10308,7 +10818,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念491\n\nDocker概念说明",
-    "slug": "docker概念491"
+    "slug": "docker概念491",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0492",
@@ -10329,7 +10840,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念492\n\nDocker概念说明",
-    "slug": "docker概念492"
+    "slug": "docker概念492",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0493",
@@ -10350,7 +10862,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念493\n\nDocker概念说明",
-    "slug": "docker概念493"
+    "slug": "docker概念493",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0494",
@@ -10371,7 +10884,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念494\n\nDocker概念说明",
-    "slug": "docker概念494"
+    "slug": "docker概念494",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0495",
@@ -10392,7 +10906,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念495\n\nDocker概念说明",
-    "slug": "docker概念495"
+    "slug": "docker概念495",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0496",
@@ -10413,7 +10928,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念496\n\nDocker概念说明",
-    "slug": "docker概念496"
+    "slug": "docker概念496",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0497",
@@ -10434,7 +10950,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念497\n\nDocker概念说明",
-    "slug": "docker概念497"
+    "slug": "docker概念497",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0498",
@@ -10455,7 +10972,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念498\n\nDocker概念说明",
-    "slug": "docker概念498"
+    "slug": "docker概念498",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0499",
@@ -10476,7 +10994,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念499\n\nDocker概念说明",
-    "slug": "docker概念499"
+    "slug": "docker概念499",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0500",
@@ -10497,7 +11016,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念500\n\nDocker概念说明",
-    "slug": "docker概念500"
+    "slug": "docker概念500",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0501",
@@ -10518,7 +11038,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念501\n\nDocker概念说明",
-    "slug": "docker概念501"
+    "slug": "docker概念501",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0502",
@@ -10539,7 +11060,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念502\n\nDocker概念说明",
-    "slug": "docker概念502"
+    "slug": "docker概念502",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0503",
@@ -10560,7 +11082,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念503\n\nDocker概念说明",
-    "slug": "docker概念503"
+    "slug": "docker概念503",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0504",
@@ -10581,7 +11104,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念504\n\nDocker概念说明",
-    "slug": "docker概念504"
+    "slug": "docker概念504",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0505",
@@ -10602,7 +11126,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念505\n\nDocker概念说明",
-    "slug": "docker概念505"
+    "slug": "docker概念505",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0506",
@@ -10623,7 +11148,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念506\n\nDocker概念说明",
-    "slug": "docker概念506"
+    "slug": "docker概念506",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0507",
@@ -10644,7 +11170,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念507\n\nDocker概念说明",
-    "slug": "docker概念507"
+    "slug": "docker概念507",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0508",
@@ -10665,7 +11192,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念508\n\nDocker概念说明",
-    "slug": "docker概念508"
+    "slug": "docker概念508",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0509",
@@ -10686,7 +11214,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念509\n\nDocker概念说明",
-    "slug": "docker概念509"
+    "slug": "docker概念509",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0510",
@@ -10707,7 +11236,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念510\n\nDocker概念说明",
-    "slug": "docker概念510"
+    "slug": "docker概念510",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0511",
@@ -10728,7 +11258,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念511\n\nDocker概念说明",
-    "slug": "docker概念511"
+    "slug": "docker概念511",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0512",
@@ -10749,7 +11280,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念512\n\nDocker概念说明",
-    "slug": "docker概念512"
+    "slug": "docker概念512",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0513",
@@ -10770,7 +11302,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念513\n\nDocker概念说明",
-    "slug": "docker概念513"
+    "slug": "docker概念513",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0514",
@@ -10791,7 +11324,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念514\n\nDocker概念说明",
-    "slug": "docker概念514"
+    "slug": "docker概念514",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0515",
@@ -10812,7 +11346,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念515\n\nDocker概念说明",
-    "slug": "docker概念515"
+    "slug": "docker概念515",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0516",
@@ -10833,7 +11368,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念516\n\nDocker概念说明",
-    "slug": "docker概念516"
+    "slug": "docker概念516",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0517",
@@ -10854,7 +11390,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念517\n\nDocker概念说明",
-    "slug": "docker概念517"
+    "slug": "docker概念517",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0518",
@@ -10875,7 +11412,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念518\n\nDocker概念说明",
-    "slug": "docker概念518"
+    "slug": "docker概念518",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0519",
@@ -10896,7 +11434,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念519\n\nDocker概念说明",
-    "slug": "docker概念519"
+    "slug": "docker概念519",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0520",
@@ -10917,7 +11456,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念520\n\nDocker概念说明",
-    "slug": "docker概念520"
+    "slug": "docker概念520",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0521",
@@ -10938,7 +11478,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念521\n\nDocker概念说明",
-    "slug": "docker概念521"
+    "slug": "docker概念521",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0522",
@@ -10959,7 +11500,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念522\n\nDocker概念说明",
-    "slug": "docker概念522"
+    "slug": "docker概念522",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0523",
@@ -10980,7 +11522,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念523\n\nDocker概念说明",
-    "slug": "docker概念523"
+    "slug": "docker概念523",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0524",
@@ -11001,7 +11544,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念524\n\nDocker概念说明",
-    "slug": "docker概念524"
+    "slug": "docker概念524",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0525",
@@ -11022,7 +11566,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念525\n\nDocker概念说明",
-    "slug": "docker概念525"
+    "slug": "docker概念525",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0526",
@@ -11043,7 +11588,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念526\n\nDocker概念说明",
-    "slug": "docker概念526"
+    "slug": "docker概念526",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0527",
@@ -11064,7 +11610,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念527\n\nDocker概念说明",
-    "slug": "docker概念527"
+    "slug": "docker概念527",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0528",
@@ -11085,7 +11632,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念528\n\nDocker概念说明",
-    "slug": "docker概念528"
+    "slug": "docker概念528",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0529",
@@ -11106,7 +11654,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念529\n\nDocker概念说明",
-    "slug": "docker概念529"
+    "slug": "docker概念529",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0530",
@@ -11127,7 +11676,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念530\n\nDocker概念说明",
-    "slug": "docker概念530"
+    "slug": "docker概念530",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0531",
@@ -11148,7 +11698,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念531\n\nDocker概念说明",
-    "slug": "docker概念531"
+    "slug": "docker概念531",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0532",
@@ -11169,7 +11720,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念532\n\nDocker概念说明",
-    "slug": "docker概念532"
+    "slug": "docker概念532",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0533",
@@ -11190,7 +11742,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念533\n\nDocker概念说明",
-    "slug": "docker概念533"
+    "slug": "docker概念533",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0534",
@@ -11211,7 +11764,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念534\n\nDocker概念说明",
-    "slug": "docker概念534"
+    "slug": "docker概念534",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0535",
@@ -11232,7 +11786,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念535\n\nDocker概念说明",
-    "slug": "docker概念535"
+    "slug": "docker概念535",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0536",
@@ -11253,7 +11808,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念536\n\nDocker概念说明",
-    "slug": "docker概念536"
+    "slug": "docker概念536",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0537",
@@ -11274,7 +11830,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念537\n\nDocker概念说明",
-    "slug": "docker概念537"
+    "slug": "docker概念537",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0538",
@@ -11295,7 +11852,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念538\n\nDocker概念说明",
-    "slug": "docker概念538"
+    "slug": "docker概念538",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0539",
@@ -11316,7 +11874,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念539\n\nDocker概念说明",
-    "slug": "docker概念539"
+    "slug": "docker概念539",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0540",
@@ -11337,7 +11896,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念540\n\nDocker概念说明",
-    "slug": "docker概念540"
+    "slug": "docker概念540",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0541",
@@ -11358,7 +11918,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念541\n\nDocker概念说明",
-    "slug": "docker概念541"
+    "slug": "docker概念541",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0542",
@@ -11379,7 +11940,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念542\n\nDocker概念说明",
-    "slug": "docker概念542"
+    "slug": "docker概念542",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0543",
@@ -11400,7 +11962,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念543\n\nDocker概念说明",
-    "slug": "docker概念543"
+    "slug": "docker概念543",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0544",
@@ -11421,7 +11984,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念544\n\nDocker概念说明",
-    "slug": "docker概念544"
+    "slug": "docker概念544",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0545",
@@ -11442,7 +12006,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念545\n\nDocker概念说明",
-    "slug": "docker概念545"
+    "slug": "docker概念545",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0546",
@@ -11463,7 +12028,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念546\n\nDocker概念说明",
-    "slug": "docker概念546"
+    "slug": "docker概念546",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0547",
@@ -11484,7 +12050,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念547\n\nDocker概念说明",
-    "slug": "docker概念547"
+    "slug": "docker概念547",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0548",
@@ -11505,7 +12072,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念548\n\nDocker概念说明",
-    "slug": "docker概念548"
+    "slug": "docker概念548",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0549",
@@ -11526,7 +12094,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念549\n\nDocker概念说明",
-    "slug": "docker概念549"
+    "slug": "docker概念549",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0550",
@@ -11547,7 +12116,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念550\n\nDocker概念说明",
-    "slug": "docker概念550"
+    "slug": "docker概念550",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0551",
@@ -11568,7 +12138,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念551\n\nDocker概念说明",
-    "slug": "docker概念551"
+    "slug": "docker概念551",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0552",
@@ -11589,7 +12160,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念552\n\nDocker概念说明",
-    "slug": "docker概念552"
+    "slug": "docker概念552",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0553",
@@ -11610,7 +12182,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念553\n\nDocker概念说明",
-    "slug": "docker概念553"
+    "slug": "docker概念553",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0554",
@@ -11631,7 +12204,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念554\n\nDocker概念说明",
-    "slug": "docker概念554"
+    "slug": "docker概念554",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0555",
@@ -11652,7 +12226,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念555\n\nDocker概念说明",
-    "slug": "docker概念555"
+    "slug": "docker概念555",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0556",
@@ -11673,7 +12248,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念556\n\nDocker概念说明",
-    "slug": "docker概念556"
+    "slug": "docker概念556",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0557",
@@ -11694,7 +12270,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念557\n\nDocker概念说明",
-    "slug": "docker概念557"
+    "slug": "docker概念557",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0558",
@@ -11715,7 +12292,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念558\n\nDocker概念说明",
-    "slug": "docker概念558"
+    "slug": "docker概念558",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0559",
@@ -11736,7 +12314,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念559\n\nDocker概念说明",
-    "slug": "docker概念559"
+    "slug": "docker概念559",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0560",
@@ -11757,7 +12336,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念560\n\nDocker概念说明",
-    "slug": "docker概念560"
+    "slug": "docker概念560",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0561",
@@ -11778,7 +12358,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念561\n\nDocker概念说明",
-    "slug": "docker概念561"
+    "slug": "docker概念561",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0562",
@@ -11799,7 +12380,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念562\n\nDocker概念说明",
-    "slug": "docker概念562"
+    "slug": "docker概念562",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0563",
@@ -11820,7 +12402,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念563\n\nDocker概念说明",
-    "slug": "docker概念563"
+    "slug": "docker概念563",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0564",
@@ -11841,7 +12424,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念564\n\nDocker概念说明",
-    "slug": "docker概念564"
+    "slug": "docker概念564",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0565",
@@ -11862,7 +12446,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念565\n\nDocker概念说明",
-    "slug": "docker概念565"
+    "slug": "docker概念565",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0566",
@@ -11883,7 +12468,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念566\n\nDocker概念说明",
-    "slug": "docker概念566"
+    "slug": "docker概念566",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0567",
@@ -11904,7 +12490,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念567\n\nDocker概念说明",
-    "slug": "docker概念567"
+    "slug": "docker概念567",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0568",
@@ -11925,7 +12512,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念568\n\nDocker概念说明",
-    "slug": "docker概念568"
+    "slug": "docker概念568",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0569",
@@ -11946,7 +12534,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念569\n\nDocker概念说明",
-    "slug": "docker概念569"
+    "slug": "docker概念569",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0570",
@@ -11967,7 +12556,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念570\n\nDocker概念说明",
-    "slug": "docker概念570"
+    "slug": "docker概念570",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0571",
@@ -11988,7 +12578,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念571\n\nDocker概念说明",
-    "slug": "docker概念571"
+    "slug": "docker概念571",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0572",
@@ -12009,7 +12600,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念572\n\nDocker概念说明",
-    "slug": "docker概念572"
+    "slug": "docker概念572",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0573",
@@ -12030,7 +12622,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念573\n\nDocker概念说明",
-    "slug": "docker概念573"
+    "slug": "docker概念573",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0574",
@@ -12051,7 +12644,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念574\n\nDocker概念说明",
-    "slug": "docker概念574"
+    "slug": "docker概念574",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0575",
@@ -12072,7 +12666,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念575\n\nDocker概念说明",
-    "slug": "docker概念575"
+    "slug": "docker概念575",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0576",
@@ -12093,7 +12688,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念576\n\nDocker概念说明",
-    "slug": "docker概念576"
+    "slug": "docker概念576",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0577",
@@ -12114,7 +12710,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念577\n\nDocker概念说明",
-    "slug": "docker概念577"
+    "slug": "docker概念577",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0578",
@@ -12135,7 +12732,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念578\n\nDocker概念说明",
-    "slug": "docker概念578"
+    "slug": "docker概念578",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0579",
@@ -12156,7 +12754,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念579\n\nDocker概念说明",
-    "slug": "docker概念579"
+    "slug": "docker概念579",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0580",
@@ -12177,7 +12776,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念580\n\nDocker概念说明",
-    "slug": "docker概念580"
+    "slug": "docker概念580",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0581",
@@ -12198,7 +12798,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念581\n\nDocker概念说明",
-    "slug": "docker概念581"
+    "slug": "docker概念581",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0582",
@@ -12219,7 +12820,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念582\n\nDocker概念说明",
-    "slug": "docker概念582"
+    "slug": "docker概念582",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0583",
@@ -12240,7 +12842,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念583\n\nDocker概念说明",
-    "slug": "docker概念583"
+    "slug": "docker概念583",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0584",
@@ -12261,7 +12864,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念584\n\nDocker概念说明",
-    "slug": "docker概念584"
+    "slug": "docker概念584",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0585",
@@ -12282,7 +12886,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念585\n\nDocker概念说明",
-    "slug": "docker概念585"
+    "slug": "docker概念585",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0586",
@@ -12303,7 +12908,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念586\n\nDocker概念说明",
-    "slug": "docker概念586"
+    "slug": "docker概念586",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0587",
@@ -12324,7 +12930,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念587\n\nDocker概念说明",
-    "slug": "docker概念587"
+    "slug": "docker概念587",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0588",
@@ -12345,7 +12952,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念588\n\nDocker概念说明",
-    "slug": "docker概念588"
+    "slug": "docker概念588",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0589",
@@ -12366,7 +12974,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念589\n\nDocker概念说明",
-    "slug": "docker概念589"
+    "slug": "docker概念589",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0590",
@@ -12387,7 +12996,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念590\n\nDocker概念说明",
-    "slug": "docker概念590"
+    "slug": "docker概念590",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0591",
@@ -12408,7 +13018,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念591\n\nDocker概念说明",
-    "slug": "docker概念591"
+    "slug": "docker概念591",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0592",
@@ -12429,7 +13040,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念592\n\nDocker概念说明",
-    "slug": "docker概念592"
+    "slug": "docker概念592",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0593",
@@ -12450,7 +13062,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念593\n\nDocker概念说明",
-    "slug": "docker概念593"
+    "slug": "docker概念593",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0594",
@@ -12471,7 +13084,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念594\n\nDocker概念说明",
-    "slug": "docker概念594"
+    "slug": "docker概念594",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0595",
@@ -12492,7 +13106,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念595\n\nDocker概念说明",
-    "slug": "docker概念595"
+    "slug": "docker概念595",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0596",
@@ -12513,7 +13128,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念596\n\nDocker概念说明",
-    "slug": "docker概念596"
+    "slug": "docker概念596",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0597",
@@ -12534,7 +13150,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念597\n\nDocker概念说明",
-    "slug": "docker概念597"
+    "slug": "docker概念597",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0598",
@@ -12555,7 +13172,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念598\n\nDocker概念说明",
-    "slug": "docker概念598"
+    "slug": "docker概念598",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0599",
@@ -12576,7 +13194,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念599\n\nDocker概念说明",
-    "slug": "docker概念599"
+    "slug": "docker概念599",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0600",
@@ -12597,7 +13216,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念600\n\nDocker概念说明",
-    "slug": "docker概念600"
+    "slug": "docker概念600",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0601",
@@ -12618,7 +13238,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念601\n\nDocker概念说明",
-    "slug": "docker概念601"
+    "slug": "docker概念601",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0602",
@@ -12639,7 +13260,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念602\n\nDocker概念说明",
-    "slug": "docker概念602"
+    "slug": "docker概念602",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0603",
@@ -12660,7 +13282,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念603\n\nDocker概念说明",
-    "slug": "docker概念603"
+    "slug": "docker概念603",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0604",
@@ -12681,7 +13304,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念604\n\nDocker概念说明",
-    "slug": "docker概念604"
+    "slug": "docker概念604",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0605",
@@ -12702,7 +13326,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念605\n\nDocker概念说明",
-    "slug": "docker概念605"
+    "slug": "docker概念605",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0606",
@@ -12723,7 +13348,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念606\n\nDocker概念说明",
-    "slug": "docker概念606"
+    "slug": "docker概念606",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0607",
@@ -12744,7 +13370,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念607\n\nDocker概念说明",
-    "slug": "docker概念607"
+    "slug": "docker概念607",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0608",
@@ -12765,7 +13392,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念608\n\nDocker概念说明",
-    "slug": "docker概念608"
+    "slug": "docker概念608",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0609",
@@ -12786,7 +13414,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念609\n\nDocker概念说明",
-    "slug": "docker概念609"
+    "slug": "docker概念609",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0610",
@@ -12807,7 +13436,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念610\n\nDocker概念说明",
-    "slug": "docker概念610"
+    "slug": "docker概念610",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0611",
@@ -12828,7 +13458,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念611\n\nDocker概念说明",
-    "slug": "docker概念611"
+    "slug": "docker概念611",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0612",
@@ -12849,7 +13480,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念612\n\nDocker概念说明",
-    "slug": "docker概念612"
+    "slug": "docker概念612",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0613",
@@ -12870,7 +13502,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念613\n\nDocker概念说明",
-    "slug": "docker概念613"
+    "slug": "docker概念613",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0614",
@@ -12891,7 +13524,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念614\n\nDocker概念说明",
-    "slug": "docker概念614"
+    "slug": "docker概念614",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0615",
@@ -12912,7 +13546,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念615\n\nDocker概念说明",
-    "slug": "docker概念615"
+    "slug": "docker概念615",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0616",
@@ -12933,7 +13568,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念616\n\nDocker概念说明",
-    "slug": "docker概念616"
+    "slug": "docker概念616",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0617",
@@ -12954,7 +13590,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念617\n\nDocker概念说明",
-    "slug": "docker概念617"
+    "slug": "docker概念617",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0618",
@@ -12975,7 +13612,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念618\n\nDocker概念说明",
-    "slug": "docker概念618"
+    "slug": "docker概念618",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0619",
@@ -12996,7 +13634,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念619\n\nDocker概念说明",
-    "slug": "docker概念619"
+    "slug": "docker概念619",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0620",
@@ -13017,7 +13656,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念620\n\nDocker概念说明",
-    "slug": "docker概念620"
+    "slug": "docker概念620",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0621",
@@ -13038,7 +13678,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念621\n\nDocker概念说明",
-    "slug": "docker概念621"
+    "slug": "docker概念621",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0622",
@@ -13059,7 +13700,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念622\n\nDocker概念说明",
-    "slug": "docker概念622"
+    "slug": "docker概念622",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0623",
@@ -13080,7 +13722,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念623\n\nDocker概念说明",
-    "slug": "docker概念623"
+    "slug": "docker概念623",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0624",
@@ -13101,7 +13744,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念624\n\nDocker概念说明",
-    "slug": "docker概念624"
+    "slug": "docker概念624",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0625",
@@ -13122,7 +13766,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念625\n\nDocker概念说明",
-    "slug": "docker概念625"
+    "slug": "docker概念625",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0626",
@@ -13143,7 +13788,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念626\n\nDocker概念说明",
-    "slug": "docker概念626"
+    "slug": "docker概念626",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0627",
@@ -13164,7 +13810,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念627\n\nDocker概念说明",
-    "slug": "docker概念627"
+    "slug": "docker概念627",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0628",
@@ -13185,7 +13832,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念628\n\nDocker概念说明",
-    "slug": "docker概念628"
+    "slug": "docker概念628",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0629",
@@ -13206,7 +13854,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念629\n\nDocker概念说明",
-    "slug": "docker概念629"
+    "slug": "docker概念629",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0630",
@@ -13227,7 +13876,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念630\n\nDocker概念说明",
-    "slug": "docker概念630"
+    "slug": "docker概念630",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0631",
@@ -13248,7 +13898,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念631\n\nDocker概念说明",
-    "slug": "docker概念631"
+    "slug": "docker概念631",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0632",
@@ -13269,7 +13920,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念632\n\nDocker概念说明",
-    "slug": "docker概念632"
+    "slug": "docker概念632",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0633",
@@ -13290,7 +13942,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念633\n\nDocker概念说明",
-    "slug": "docker概念633"
+    "slug": "docker概念633",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0634",
@@ -13311,7 +13964,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念634\n\nDocker概念说明",
-    "slug": "docker概念634"
+    "slug": "docker概念634",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0635",
@@ -13332,7 +13986,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念635\n\nDocker概念说明",
-    "slug": "docker概念635"
+    "slug": "docker概念635",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0636",
@@ -13353,7 +14008,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念636\n\nDocker概念说明",
-    "slug": "docker概念636"
+    "slug": "docker概念636",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0637",
@@ -13374,7 +14030,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念637\n\nDocker概念说明",
-    "slug": "docker概念637"
+    "slug": "docker概念637",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0638",
@@ -13395,7 +14052,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念638\n\nDocker概念说明",
-    "slug": "docker概念638"
+    "slug": "docker概念638",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0639",
@@ -13416,7 +14074,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念639\n\nDocker概念说明",
-    "slug": "docker概念639"
+    "slug": "docker概念639",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0640",
@@ -13437,7 +14096,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念640\n\nDocker概念说明",
-    "slug": "docker概念640"
+    "slug": "docker概念640",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0641",
@@ -13458,7 +14118,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念641\n\nDocker概念说明",
-    "slug": "docker概念641"
+    "slug": "docker概念641",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0642",
@@ -13479,7 +14140,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念642\n\nDocker概念说明",
-    "slug": "docker概念642"
+    "slug": "docker概念642",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0643",
@@ -13500,7 +14162,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念643\n\nDocker概念说明",
-    "slug": "docker概念643"
+    "slug": "docker概念643",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0644",
@@ -13521,7 +14184,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念644\n\nDocker概念说明",
-    "slug": "docker概念644"
+    "slug": "docker概念644",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0645",
@@ -13542,7 +14206,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念645\n\nDocker概念说明",
-    "slug": "docker概念645"
+    "slug": "docker概念645",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0646",
@@ -13563,7 +14228,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念646\n\nDocker概念说明",
-    "slug": "docker概念646"
+    "slug": "docker概念646",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0647",
@@ -13584,7 +14250,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念647\n\nDocker概念说明",
-    "slug": "docker概念647"
+    "slug": "docker概念647",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0648",
@@ -13605,7 +14272,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念648\n\nDocker概念说明",
-    "slug": "docker概念648"
+    "slug": "docker概念648",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0649",
@@ -13626,7 +14294,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念649\n\nDocker概念说明",
-    "slug": "docker概念649"
+    "slug": "docker概念649",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0650",
@@ -13647,7 +14316,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念650\n\nDocker概念说明",
-    "slug": "docker概念650"
+    "slug": "docker概念650",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0651",
@@ -13668,7 +14338,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念651\n\nDocker概念说明",
-    "slug": "docker概念651"
+    "slug": "docker概念651",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0652",
@@ -13689,7 +14360,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念652\n\nDocker概念说明",
-    "slug": "docker概念652"
+    "slug": "docker概念652",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0653",
@@ -13710,7 +14382,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念653\n\nDocker概念说明",
-    "slug": "docker概念653"
+    "slug": "docker概念653",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0654",
@@ -13731,7 +14404,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念654\n\nDocker概念说明",
-    "slug": "docker概念654"
+    "slug": "docker概念654",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0655",
@@ -13752,7 +14426,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念655\n\nDocker概念说明",
-    "slug": "docker概念655"
+    "slug": "docker概念655",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0656",
@@ -13773,7 +14448,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念656\n\nDocker概念说明",
-    "slug": "docker概念656"
+    "slug": "docker概念656",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0657",
@@ -13794,7 +14470,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念657\n\nDocker概念说明",
-    "slug": "docker概念657"
+    "slug": "docker概念657",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0658",
@@ -13815,7 +14492,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念658\n\nDocker概念说明",
-    "slug": "docker概念658"
+    "slug": "docker概念658",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0659",
@@ -13836,7 +14514,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念659\n\nDocker概念说明",
-    "slug": "docker概念659"
+    "slug": "docker概念659",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0660",
@@ -13857,7 +14536,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念660\n\nDocker概念说明",
-    "slug": "docker概念660"
+    "slug": "docker概念660",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0661",
@@ -13878,7 +14558,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念661\n\nDocker概念说明",
-    "slug": "docker概念661"
+    "slug": "docker概念661",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0662",
@@ -13899,7 +14580,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念662\n\nDocker概念说明",
-    "slug": "docker概念662"
+    "slug": "docker概念662",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0663",
@@ -13920,7 +14602,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念663\n\nDocker概念说明",
-    "slug": "docker概念663"
+    "slug": "docker概念663",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0664",
@@ -13941,7 +14624,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念664\n\nDocker概念说明",
-    "slug": "docker概念664"
+    "slug": "docker概念664",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0665",
@@ -13962,7 +14646,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念665\n\nDocker概念说明",
-    "slug": "docker概念665"
+    "slug": "docker概念665",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0666",
@@ -13983,7 +14668,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念666\n\nDocker概念说明",
-    "slug": "docker概念666"
+    "slug": "docker概念666",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0667",
@@ -14004,7 +14690,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念667\n\nDocker概念说明",
-    "slug": "docker概念667"
+    "slug": "docker概念667",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0668",
@@ -14025,7 +14712,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念668\n\nDocker概念说明",
-    "slug": "docker概念668"
+    "slug": "docker概念668",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0669",
@@ -14046,7 +14734,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念669\n\nDocker概念说明",
-    "slug": "docker概念669"
+    "slug": "docker概念669",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0670",
@@ -14067,7 +14756,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念670\n\nDocker概念说明",
-    "slug": "docker概念670"
+    "slug": "docker概念670",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0671",
@@ -14088,7 +14778,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念671\n\nDocker概念说明",
-    "slug": "docker概念671"
+    "slug": "docker概念671",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0672",
@@ -14109,7 +14800,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念672\n\nDocker概念说明",
-    "slug": "docker概念672"
+    "slug": "docker概念672",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0673",
@@ -14130,7 +14822,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念673\n\nDocker概念说明",
-    "slug": "docker概念673"
+    "slug": "docker概念673",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0674",
@@ -14151,7 +14844,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念674\n\nDocker概念说明",
-    "slug": "docker概念674"
+    "slug": "docker概念674",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0675",
@@ -14172,7 +14866,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念675\n\nDocker概念说明",
-    "slug": "docker概念675"
+    "slug": "docker概念675",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0676",
@@ -14193,7 +14888,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念676\n\nDocker概念说明",
-    "slug": "docker概念676"
+    "slug": "docker概念676",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0677",
@@ -14214,7 +14910,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念677\n\nDocker概念说明",
-    "slug": "docker概念677"
+    "slug": "docker概念677",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0678",
@@ -14235,7 +14932,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念678\n\nDocker概念说明",
-    "slug": "docker概念678"
+    "slug": "docker概念678",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0679",
@@ -14256,7 +14954,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念679\n\nDocker概念说明",
-    "slug": "docker概念679"
+    "slug": "docker概念679",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0680",
@@ -14277,7 +14976,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念680\n\nDocker概念说明",
-    "slug": "docker概念680"
+    "slug": "docker概念680",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0681",
@@ -14298,7 +14998,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念681\n\nDocker概念说明",
-    "slug": "docker概念681"
+    "slug": "docker概念681",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0682",
@@ -14319,7 +15020,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念682\n\nDocker概念说明",
-    "slug": "docker概念682"
+    "slug": "docker概念682",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0683",
@@ -14340,7 +15042,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念683\n\nDocker概念说明",
-    "slug": "docker概念683"
+    "slug": "docker概念683",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0684",
@@ -14361,7 +15064,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念684\n\nDocker概念说明",
-    "slug": "docker概念684"
+    "slug": "docker概念684",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0685",
@@ -14382,7 +15086,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念685\n\nDocker概念说明",
-    "slug": "docker概念685"
+    "slug": "docker概念685",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0686",
@@ -14403,7 +15108,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念686\n\nDocker概念说明",
-    "slug": "docker概念686"
+    "slug": "docker概念686",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0687",
@@ -14424,7 +15130,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念687\n\nDocker概念说明",
-    "slug": "docker概念687"
+    "slug": "docker概念687",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0688",
@@ -14445,7 +15152,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念688\n\nDocker概念说明",
-    "slug": "docker概念688"
+    "slug": "docker概念688",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0689",
@@ -14466,7 +15174,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念689\n\nDocker概念说明",
-    "slug": "docker概念689"
+    "slug": "docker概念689",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0690",
@@ -14487,7 +15196,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念690\n\nDocker概念说明",
-    "slug": "docker概念690"
+    "slug": "docker概念690",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0691",
@@ -14508,7 +15218,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念691\n\nDocker概念说明",
-    "slug": "docker概念691"
+    "slug": "docker概念691",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0692",
@@ -14529,7 +15240,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念692\n\nDocker概念说明",
-    "slug": "docker概念692"
+    "slug": "docker概念692",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0693",
@@ -14550,7 +15262,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念693\n\nDocker概念说明",
-    "slug": "docker概念693"
+    "slug": "docker概念693",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0694",
@@ -14571,7 +15284,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念694\n\nDocker概念说明",
-    "slug": "docker概念694"
+    "slug": "docker概念694",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0695",
@@ -14592,7 +15306,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念695\n\nDocker概念说明",
-    "slug": "docker概念695"
+    "slug": "docker概念695",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0696",
@@ -14613,7 +15328,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念696\n\nDocker概念说明",
-    "slug": "docker概念696"
+    "slug": "docker概念696",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0697",
@@ -14634,7 +15350,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念697\n\nDocker概念说明",
-    "slug": "docker概念697"
+    "slug": "docker概念697",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0698",
@@ -14655,7 +15372,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念698\n\nDocker概念说明",
-    "slug": "docker概念698"
+    "slug": "docker概念698",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0699",
@@ -14676,7 +15394,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念699\n\nDocker概念说明",
-    "slug": "docker概念699"
+    "slug": "docker概念699",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0700",
@@ -14697,7 +15416,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念700\n\nDocker概念说明",
-    "slug": "docker概念700"
+    "slug": "docker概念700",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0701",
@@ -14718,7 +15438,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念701\n\nDocker概念说明",
-    "slug": "docker概念701"
+    "slug": "docker概念701",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0702",
@@ -14739,7 +15460,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念702\n\nDocker概念说明",
-    "slug": "docker概念702"
+    "slug": "docker概念702",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0703",
@@ -14760,7 +15482,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念703\n\nDocker概念说明",
-    "slug": "docker概念703"
+    "slug": "docker概念703",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0704",
@@ -14781,7 +15504,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念704\n\nDocker概念说明",
-    "slug": "docker概念704"
+    "slug": "docker概念704",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0705",
@@ -14802,7 +15526,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念705\n\nDocker概念说明",
-    "slug": "docker概念705"
+    "slug": "docker概念705",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0706",
@@ -14823,7 +15548,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念706\n\nDocker概念说明",
-    "slug": "docker概念706"
+    "slug": "docker概念706",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0707",
@@ -14844,7 +15570,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念707\n\nDocker概念说明",
-    "slug": "docker概念707"
+    "slug": "docker概念707",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0708",
@@ -14865,7 +15592,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念708\n\nDocker概念说明",
-    "slug": "docker概念708"
+    "slug": "docker概念708",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0709",
@@ -14886,7 +15614,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念709\n\nDocker概念说明",
-    "slug": "docker概念709"
+    "slug": "docker概念709",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0710",
@@ -14907,7 +15636,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念710\n\nDocker概念说明",
-    "slug": "docker概念710"
+    "slug": "docker概念710",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0711",
@@ -14928,7 +15658,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念711\n\nDocker概念说明",
-    "slug": "docker概念711"
+    "slug": "docker概念711",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0712",
@@ -14949,7 +15680,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念712\n\nDocker概念说明",
-    "slug": "docker概念712"
+    "slug": "docker概念712",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0713",
@@ -14970,7 +15702,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念713\n\nDocker概念说明",
-    "slug": "docker概念713"
+    "slug": "docker概念713",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0714",
@@ -14991,7 +15724,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念714\n\nDocker概念说明",
-    "slug": "docker概念714"
+    "slug": "docker概念714",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0715",
@@ -15012,7 +15746,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念715\n\nDocker概念说明",
-    "slug": "docker概念715"
+    "slug": "docker概念715",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0716",
@@ -15033,7 +15768,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念716\n\nDocker概念说明",
-    "slug": "docker概念716"
+    "slug": "docker概念716",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0717",
@@ -15054,7 +15790,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念717\n\nDocker概念说明",
-    "slug": "docker概念717"
+    "slug": "docker概念717",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0718",
@@ -15075,7 +15812,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念718\n\nDocker概念说明",
-    "slug": "docker概念718"
+    "slug": "docker概念718",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0719",
@@ -15096,7 +15834,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念719\n\nDocker概念说明",
-    "slug": "docker概念719"
+    "slug": "docker概念719",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0720",
@@ -15117,7 +15856,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念720\n\nDocker概念说明",
-    "slug": "docker概念720"
+    "slug": "docker概念720",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0721",
@@ -15138,7 +15878,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念721\n\nDocker概念说明",
-    "slug": "docker概念721"
+    "slug": "docker概念721",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0722",
@@ -15159,7 +15900,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念722\n\nDocker概念说明",
-    "slug": "docker概念722"
+    "slug": "docker概念722",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0723",
@@ -15180,7 +15922,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念723\n\nDocker概念说明",
-    "slug": "docker概念723"
+    "slug": "docker概念723",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0724",
@@ -15201,7 +15944,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念724\n\nDocker概念说明",
-    "slug": "docker概念724"
+    "slug": "docker概念724",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0725",
@@ -15222,7 +15966,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念725\n\nDocker概念说明",
-    "slug": "docker概念725"
+    "slug": "docker概念725",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0726",
@@ -15243,7 +15988,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念726\n\nDocker概念说明",
-    "slug": "docker概念726"
+    "slug": "docker概念726",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0727",
@@ -15264,7 +16010,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念727\n\nDocker概念说明",
-    "slug": "docker概念727"
+    "slug": "docker概念727",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0728",
@@ -15285,7 +16032,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念728\n\nDocker概念说明",
-    "slug": "docker概念728"
+    "slug": "docker概念728",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0729",
@@ -15306,7 +16054,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念729\n\nDocker概念说明",
-    "slug": "docker概念729"
+    "slug": "docker概念729",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0730",
@@ -15327,7 +16076,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念730\n\nDocker概念说明",
-    "slug": "docker概念730"
+    "slug": "docker概念730",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0731",
@@ -15348,7 +16098,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念731\n\nDocker概念说明",
-    "slug": "docker概念731"
+    "slug": "docker概念731",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0732",
@@ -15369,7 +16120,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念732\n\nDocker概念说明",
-    "slug": "docker概念732"
+    "slug": "docker概念732",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0733",
@@ -15390,7 +16142,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念733\n\nDocker概念说明",
-    "slug": "docker概念733"
+    "slug": "docker概念733",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0734",
@@ -15411,7 +16164,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念734\n\nDocker概念说明",
-    "slug": "docker概念734"
+    "slug": "docker概念734",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0735",
@@ -15432,7 +16186,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念735\n\nDocker概念说明",
-    "slug": "docker概念735"
+    "slug": "docker概念735",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0736",
@@ -15453,7 +16208,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念736\n\nDocker概念说明",
-    "slug": "docker概念736"
+    "slug": "docker概念736",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0737",
@@ -15474,7 +16230,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念737\n\nDocker概念说明",
-    "slug": "docker概念737"
+    "slug": "docker概念737",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0738",
@@ -15495,7 +16252,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念738\n\nDocker概念说明",
-    "slug": "docker概念738"
+    "slug": "docker概念738",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0739",
@@ -15516,7 +16274,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念739\n\nDocker概念说明",
-    "slug": "docker概念739"
+    "slug": "docker概念739",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0740",
@@ -15537,7 +16296,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker概念740\n\nDocker概念说明",
-    "slug": "docker概念740"
+    "slug": "docker概念740",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0741",
@@ -15558,7 +16318,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入741\n\nDocker深入说明",
-    "slug": "docker深入741"
+    "slug": "docker深入741",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0742",
@@ -15579,7 +16340,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入742\n\nDocker深入说明",
-    "slug": "docker深入742"
+    "slug": "docker深入742",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0743",
@@ -15600,7 +16362,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入743\n\nDocker深入说明",
-    "slug": "docker深入743"
+    "slug": "docker深入743",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0744",
@@ -15621,7 +16384,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入744\n\nDocker深入说明",
-    "slug": "docker深入744"
+    "slug": "docker深入744",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0745",
@@ -15642,7 +16406,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入745\n\nDocker深入说明",
-    "slug": "docker深入745"
+    "slug": "docker深入745",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0746",
@@ -15663,7 +16428,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入746\n\nDocker深入说明",
-    "slug": "docker深入746"
+    "slug": "docker深入746",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0747",
@@ -15684,7 +16450,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入747\n\nDocker深入说明",
-    "slug": "docker深入747"
+    "slug": "docker深入747",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0748",
@@ -15705,7 +16472,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入748\n\nDocker深入说明",
-    "slug": "docker深入748"
+    "slug": "docker深入748",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0749",
@@ -15726,7 +16494,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入749\n\nDocker深入说明",
-    "slug": "docker深入749"
+    "slug": "docker深入749",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0750",
@@ -15747,7 +16516,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入750\n\nDocker深入说明",
-    "slug": "docker深入750"
+    "slug": "docker深入750",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0751",
@@ -15768,7 +16538,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入751\n\nDocker深入说明",
-    "slug": "docker深入751"
+    "slug": "docker深入751",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0752",
@@ -15789,7 +16560,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入752\n\nDocker深入说明",
-    "slug": "docker深入752"
+    "slug": "docker深入752",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0753",
@@ -15810,7 +16582,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入753\n\nDocker深入说明",
-    "slug": "docker深入753"
+    "slug": "docker深入753",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0754",
@@ -15831,7 +16604,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入754\n\nDocker深入说明",
-    "slug": "docker深入754"
+    "slug": "docker深入754",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0755",
@@ -15852,7 +16626,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入755\n\nDocker深入说明",
-    "slug": "docker深入755"
+    "slug": "docker深入755",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0756",
@@ -15873,7 +16648,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入756\n\nDocker深入说明",
-    "slug": "docker深入756"
+    "slug": "docker深入756",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0757",
@@ -15894,7 +16670,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入757\n\nDocker深入说明",
-    "slug": "docker深入757"
+    "slug": "docker深入757",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0758",
@@ -15915,7 +16692,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入758\n\nDocker深入说明",
-    "slug": "docker深入758"
+    "slug": "docker深入758",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0759",
@@ -15936,7 +16714,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入759\n\nDocker深入说明",
-    "slug": "docker深入759"
+    "slug": "docker深入759",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0760",
@@ -15957,7 +16736,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入760\n\nDocker深入说明",
-    "slug": "docker深入760"
+    "slug": "docker深入760",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0761",
@@ -15978,7 +16758,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入761\n\nDocker深入说明",
-    "slug": "docker深入761"
+    "slug": "docker深入761",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0762",
@@ -15999,7 +16780,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入762\n\nDocker深入说明",
-    "slug": "docker深入762"
+    "slug": "docker深入762",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0763",
@@ -16020,7 +16802,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入763\n\nDocker深入说明",
-    "slug": "docker深入763"
+    "slug": "docker深入763",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0764",
@@ -16041,7 +16824,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入764\n\nDocker深入说明",
-    "slug": "docker深入764"
+    "slug": "docker深入764",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0765",
@@ -16062,7 +16846,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入765\n\nDocker深入说明",
-    "slug": "docker深入765"
+    "slug": "docker深入765",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0766",
@@ -16083,7 +16868,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入766\n\nDocker深入说明",
-    "slug": "docker深入766"
+    "slug": "docker深入766",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0767",
@@ -16104,7 +16890,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入767\n\nDocker深入说明",
-    "slug": "docker深入767"
+    "slug": "docker深入767",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0768",
@@ -16125,7 +16912,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入768\n\nDocker深入说明",
-    "slug": "docker深入768"
+    "slug": "docker深入768",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0769",
@@ -16146,7 +16934,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入769\n\nDocker深入说明",
-    "slug": "docker深入769"
+    "slug": "docker深入769",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0770",
@@ -16167,7 +16956,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入770\n\nDocker深入说明",
-    "slug": "docker深入770"
+    "slug": "docker深入770",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0771",
@@ -16188,7 +16978,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入771\n\nDocker深入说明",
-    "slug": "docker深入771"
+    "slug": "docker深入771",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0772",
@@ -16209,7 +17000,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入772\n\nDocker深入说明",
-    "slug": "docker深入772"
+    "slug": "docker深入772",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0773",
@@ -16230,7 +17022,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入773\n\nDocker深入说明",
-    "slug": "docker深入773"
+    "slug": "docker深入773",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0774",
@@ -16251,7 +17044,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入774\n\nDocker深入说明",
-    "slug": "docker深入774"
+    "slug": "docker深入774",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0775",
@@ -16272,7 +17066,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入775\n\nDocker深入说明",
-    "slug": "docker深入775"
+    "slug": "docker深入775",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0776",
@@ -16293,7 +17088,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入776\n\nDocker深入说明",
-    "slug": "docker深入776"
+    "slug": "docker深入776",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0777",
@@ -16314,7 +17110,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入777\n\nDocker深入说明",
-    "slug": "docker深入777"
+    "slug": "docker深入777",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0778",
@@ -16335,7 +17132,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入778\n\nDocker深入说明",
-    "slug": "docker深入778"
+    "slug": "docker深入778",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0779",
@@ -16356,7 +17154,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入779\n\nDocker深入说明",
-    "slug": "docker深入779"
+    "slug": "docker深入779",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0780",
@@ -16377,7 +17176,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入780\n\nDocker深入说明",
-    "slug": "docker深入780"
+    "slug": "docker深入780",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0781",
@@ -16398,7 +17198,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入781\n\nDocker深入说明",
-    "slug": "docker深入781"
+    "slug": "docker深入781",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0782",
@@ -16419,7 +17220,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入782\n\nDocker深入说明",
-    "slug": "docker深入782"
+    "slug": "docker深入782",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0783",
@@ -16440,7 +17242,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入783\n\nDocker深入说明",
-    "slug": "docker深入783"
+    "slug": "docker深入783",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0784",
@@ -16461,7 +17264,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入784\n\nDocker深入说明",
-    "slug": "docker深入784"
+    "slug": "docker深入784",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0785",
@@ -16482,7 +17286,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入785\n\nDocker深入说明",
-    "slug": "docker深入785"
+    "slug": "docker深入785",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0786",
@@ -16503,7 +17308,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入786\n\nDocker深入说明",
-    "slug": "docker深入786"
+    "slug": "docker深入786",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0787",
@@ -16524,7 +17330,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入787\n\nDocker深入说明",
-    "slug": "docker深入787"
+    "slug": "docker深入787",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0788",
@@ -16545,7 +17352,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入788\n\nDocker深入说明",
-    "slug": "docker深入788"
+    "slug": "docker深入788",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0789",
@@ -16566,7 +17374,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入789\n\nDocker深入说明",
-    "slug": "docker深入789"
+    "slug": "docker深入789",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0790",
@@ -16587,7 +17396,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入790\n\nDocker深入说明",
-    "slug": "docker深入790"
+    "slug": "docker深入790",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0791",
@@ -16608,7 +17418,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入791\n\nDocker深入说明",
-    "slug": "docker深入791"
+    "slug": "docker深入791",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0792",
@@ -16629,7 +17440,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入792\n\nDocker深入说明",
-    "slug": "docker深入792"
+    "slug": "docker深入792",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0793",
@@ -16650,7 +17462,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入793\n\nDocker深入说明",
-    "slug": "docker深入793"
+    "slug": "docker深入793",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0794",
@@ -16671,7 +17484,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入794\n\nDocker深入说明",
-    "slug": "docker深入794"
+    "slug": "docker深入794",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0795",
@@ -16692,7 +17506,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入795\n\nDocker深入说明",
-    "slug": "docker深入795"
+    "slug": "docker深入795",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0796",
@@ -16713,7 +17528,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入796\n\nDocker深入说明",
-    "slug": "docker深入796"
+    "slug": "docker深入796",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0797",
@@ -16734,7 +17550,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入797\n\nDocker深入说明",
-    "slug": "docker深入797"
+    "slug": "docker深入797",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0798",
@@ -16755,7 +17572,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入798\n\nDocker深入说明",
-    "slug": "docker深入798"
+    "slug": "docker深入798",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0799",
@@ -16776,7 +17594,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入799\n\nDocker深入说明",
-    "slug": "docker深入799"
+    "slug": "docker深入799",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0800",
@@ -16797,7 +17616,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入800\n\nDocker深入说明",
-    "slug": "docker深入800"
+    "slug": "docker深入800",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0801",
@@ -16818,7 +17638,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入801\n\nDocker深入说明",
-    "slug": "docker深入801"
+    "slug": "docker深入801",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0802",
@@ -16839,7 +17660,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入802\n\nDocker深入说明",
-    "slug": "docker深入802"
+    "slug": "docker深入802",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0803",
@@ -16860,7 +17682,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入803\n\nDocker深入说明",
-    "slug": "docker深入803"
+    "slug": "docker深入803",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0804",
@@ -16881,7 +17704,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入804\n\nDocker深入说明",
-    "slug": "docker深入804"
+    "slug": "docker深入804",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0805",
@@ -16902,7 +17726,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入805\n\nDocker深入说明",
-    "slug": "docker深入805"
+    "slug": "docker深入805",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0806",
@@ -16923,7 +17748,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入806\n\nDocker深入说明",
-    "slug": "docker深入806"
+    "slug": "docker深入806",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0807",
@@ -16944,7 +17770,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入807\n\nDocker深入说明",
-    "slug": "docker深入807"
+    "slug": "docker深入807",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0808",
@@ -16965,7 +17792,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入808\n\nDocker深入说明",
-    "slug": "docker深入808"
+    "slug": "docker深入808",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0809",
@@ -16986,7 +17814,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入809\n\nDocker深入说明",
-    "slug": "docker深入809"
+    "slug": "docker深入809",
+    "editorialStatus": "draft"
   },
   {
     "id": "dk-kp-0810",
@@ -17007,6 +17836,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Docker深入810\n\nDocker深入说明",
-    "slug": "docker深入810"
+    "slug": "docker深入810",
+    "editorialStatus": "draft"
   }
 ]
